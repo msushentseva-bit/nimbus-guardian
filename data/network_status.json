@@ -1,0 +1,295 @@
+{
+  "generated_at": "2026-12-21T06:00:00Z",
+  "areas": [
+    {
+      "postcode_area": "NC-01",
+      "status": "incident",
+      "incident": {
+        "incident_id": "INC-4472",
+        "type": "congestion_peak_hours",
+        "severity": "minor",
+        "started_at": "2026-12-20T20:00:00Z",
+        "estimated_restoration": "2026-12-21T10:00:00Z",
+        "premises_affected": 88,
+        "customer_message": "High evening traffic on the local aggregation link is causing reduced throughput and elevated latency during peak hours."
+      },
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-02",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-03",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-04",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-05",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-06",
+      "status": "incident",
+      "incident": {
+        "incident_id": "INC-4473",
+        "type": "exchange_maintenance",
+        "severity": "minor",
+        "started_at": "2026-12-21T00:00:00Z",
+        "estimated_restoration": "2026-12-21T11:00:00Z",
+        "premises_affected": 64,
+        "customer_message": "Planned engineering work at the local exchange is causing brief interruptions to broadband service."
+      },
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-07",
+      "status": "incident",
+      "incident": {
+        "incident_id": "INC-4471",
+        "type": "street_cabinet_fault",
+        "severity": "major",
+        "started_at": "2026-12-20T14:30:00Z",
+        "estimated_restoration": "2026-12-23T12:00:00Z",
+        "premises_affected": 142,
+        "customer_message": "A fault on the street cabinet serving this area is causing intermittent dropouts and reduced speeds."
+      },
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-08",
+      "status": "incident",
+      "incident": {
+        "incident_id": "INC-4474",
+        "type": "street_cabinet_fault",
+        "severity": "moderate",
+        "started_at": "2026-12-21T02:00:00Z",
+        "estimated_restoration": "2026-12-21T20:00:00Z",
+        "premises_affected": 115,
+        "customer_message": "A fault on the street cabinet serving this area is causing intermittent dropouts and reduced speeds."
+      },
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-09",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-10",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-11",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-12",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-13",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-14",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-15",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-16",
+      "status": "incident",
+      "incident": {
+        "incident_id": "INC-4475",
+        "type": "fibre_break",
+        "severity": "major",
+        "started_at": "2026-12-21T01:00:00Z",
+        "estimated_restoration": "2026-12-23T14:00:00Z",
+        "premises_affected": 310,
+        "customer_message": "A damaged underground fibre cable serving this area has caused a total loss of broadband service while splice repairs are underway."
+      },
+      "safe_to_remediate": false,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-17",
+      "status": "incident",
+      "incident": {
+        "incident_id": "INC-4476",
+        "type": "power_fault_at_exchange",
+        "severity": "moderate",
+        "started_at": "2026-12-20T22:00:00Z",
+        "estimated_restoration": "2026-12-22T02:00:00Z",
+        "premises_affected": 245,
+        "customer_message": "A power supply fault at the local exchange is affecting broadband stability across premises in this area."
+      },
+      "safe_to_remediate": false,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-18",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-19",
+      "status": "incident",
+      "incident": {
+        "incident_id": "INC-4477",
+        "type": "power_fault_at_exchange",
+        "severity": "moderate",
+        "started_at": "2026-12-20T22:00:00Z",
+        "estimated_restoration": "2026-12-22T00:00:00Z",
+        "premises_affected": 210,
+        "customer_message": "A power supply fault at the local exchange is affecting broadband stability across premises in this area."
+      },
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-20",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-21",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-22",
+      "status": "incident",
+      "incident": {
+        "incident_id": "INC-4489",
+        "type": "fibre_break",
+        "severity": "major",
+        "started_at": "2026-12-20T22:15:00Z",
+        "estimated_restoration": "2026-12-23T18:00:00Z",
+        "premises_affected": 276,
+        "customer_message": "A damaged underground fibre cable serving this area has caused a total loss of broadband service while splice repairs are underway."
+      },
+      "safe_to_remediate": false,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-23",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-24",
+      "status": "incident",
+      "incident": {
+        "incident_id": "INC-4478",
+        "type": "congestion_peak_hours",
+        "severity": "moderate",
+        "started_at": "2026-12-21T02:00:00Z",
+        "estimated_restoration": "2026-12-21T18:00:00Z",
+        "premises_affected": 95,
+        "customer_message": "High evening traffic on the local aggregation link is causing reduced throughput and elevated latency during peak hours."
+      },
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-25",
+      "status": "incident",
+      "incident": {
+        "incident_id": "INC-4479",
+        "type": "street_cabinet_fault",
+        "severity": "major",
+        "started_at": "2026-12-20T18:00:00Z",
+        "estimated_restoration": "2026-12-23T10:00:00Z",
+        "premises_affected": 168,
+        "customer_message": "A fault on the street cabinet serving this area is causing intermittent dropouts and reduced speeds."
+      },
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-26",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-27",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-28",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-29",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    },
+    {
+      "postcode_area": "NC-30",
+      "status": "operational",
+      "incident": null,
+      "safe_to_remediate": true,
+      "last_updated": "2026-12-21T06:00:00Z"
+    }
+  ]
+}

@@ -1,0 +1,2705 @@
+{
+  "generated_at": "2026-12-21T06:00:00Z",
+  "slots": [
+    {
+      "slot_id": "SLOT-NC01-20261222-AM",
+      "postcode_area": "NC-01",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC01-20261222-PM",
+      "postcode_area": "NC-01",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC01-20261223-AM",
+      "postcode_area": "NC-01",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC01-20261223-PM",
+      "postcode_area": "NC-01",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC01-20261224-AM",
+      "postcode_area": "NC-01",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC01-20261224-PM",
+      "postcode_area": "NC-01",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC01-20261225-AM",
+      "postcode_area": "NC-01",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC01-20261225-PM",
+      "postcode_area": "NC-01",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC01-20261226-AM",
+      "postcode_area": "NC-01",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC01-20261226-PM",
+      "postcode_area": "NC-01",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC02-20261222-AM",
+      "postcode_area": "NC-02",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC02-20261222-PM",
+      "postcode_area": "NC-02",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC02-20261223-AM",
+      "postcode_area": "NC-02",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC02-20261223-PM",
+      "postcode_area": "NC-02",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC02-20261224-AM",
+      "postcode_area": "NC-02",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC02-20261224-PM",
+      "postcode_area": "NC-02",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC02-20261225-AM",
+      "postcode_area": "NC-02",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC02-20261225-PM",
+      "postcode_area": "NC-02",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC02-20261226-AM",
+      "postcode_area": "NC-02",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC02-20261226-PM",
+      "postcode_area": "NC-02",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC03-20261222-AM",
+      "postcode_area": "NC-03",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC03-20261222-PM",
+      "postcode_area": "NC-03",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC03-20261223-AM",
+      "postcode_area": "NC-03",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC03-20261223-PM",
+      "postcode_area": "NC-03",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC03-20261224-AM",
+      "postcode_area": "NC-03",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC03-20261224-PM",
+      "postcode_area": "NC-03",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC03-20261225-AM",
+      "postcode_area": "NC-03",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC03-20261225-PM",
+      "postcode_area": "NC-03",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC03-20261226-AM",
+      "postcode_area": "NC-03",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC03-20261226-PM",
+      "postcode_area": "NC-03",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC04-20261222-AM",
+      "postcode_area": "NC-04",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC04-20261222-PM",
+      "postcode_area": "NC-04",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC04-20261223-AM",
+      "postcode_area": "NC-04",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC04-20261223-PM",
+      "postcode_area": "NC-04",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC04-20261224-AM",
+      "postcode_area": "NC-04",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC04-20261224-PM",
+      "postcode_area": "NC-04",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC04-20261225-AM",
+      "postcode_area": "NC-04",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC04-20261225-PM",
+      "postcode_area": "NC-04",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC04-20261226-AM",
+      "postcode_area": "NC-04",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC04-20261226-PM",
+      "postcode_area": "NC-04",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC05-20261222-AM",
+      "postcode_area": "NC-05",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC05-20261222-PM",
+      "postcode_area": "NC-05",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC05-20261223-AM",
+      "postcode_area": "NC-05",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC05-20261223-PM",
+      "postcode_area": "NC-05",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC05-20261224-AM",
+      "postcode_area": "NC-05",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC05-20261224-PM",
+      "postcode_area": "NC-05",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC05-20261225-AM",
+      "postcode_area": "NC-05",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC05-20261225-PM",
+      "postcode_area": "NC-05",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC05-20261226-AM",
+      "postcode_area": "NC-05",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC05-20261226-PM",
+      "postcode_area": "NC-05",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC06-20261222-AM",
+      "postcode_area": "NC-06",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC06-20261222-PM",
+      "postcode_area": "NC-06",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC06-20261223-AM",
+      "postcode_area": "NC-06",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC06-20261223-PM",
+      "postcode_area": "NC-06",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC06-20261224-AM",
+      "postcode_area": "NC-06",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC06-20261224-PM",
+      "postcode_area": "NC-06",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC06-20261225-AM",
+      "postcode_area": "NC-06",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC06-20261225-PM",
+      "postcode_area": "NC-06",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC06-20261226-AM",
+      "postcode_area": "NC-06",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC06-20261226-PM",
+      "postcode_area": "NC-06",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC07-20261222-AM",
+      "postcode_area": "NC-07",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC07-20261222-PM",
+      "postcode_area": "NC-07",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC07-20261223-AM",
+      "postcode_area": "NC-07",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC07-20261223-PM",
+      "postcode_area": "NC-07",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC07-20261224-AM",
+      "postcode_area": "NC-07",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC07-20261224-PM",
+      "postcode_area": "NC-07",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC07-20261225-AM",
+      "postcode_area": "NC-07",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC07-20261225-PM",
+      "postcode_area": "NC-07",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC07-20261226-AM",
+      "postcode_area": "NC-07",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC07-20261226-PM",
+      "postcode_area": "NC-07",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC08-20261222-AM",
+      "postcode_area": "NC-08",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC08-20261222-PM",
+      "postcode_area": "NC-08",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC08-20261223-AM",
+      "postcode_area": "NC-08",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC08-20261223-PM",
+      "postcode_area": "NC-08",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC08-20261224-AM",
+      "postcode_area": "NC-08",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC08-20261224-PM",
+      "postcode_area": "NC-08",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC08-20261225-AM",
+      "postcode_area": "NC-08",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC08-20261225-PM",
+      "postcode_area": "NC-08",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC08-20261226-AM",
+      "postcode_area": "NC-08",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC08-20261226-PM",
+      "postcode_area": "NC-08",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC09-20261222-AM",
+      "postcode_area": "NC-09",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC09-20261222-PM",
+      "postcode_area": "NC-09",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC09-20261223-AM",
+      "postcode_area": "NC-09",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC09-20261223-PM",
+      "postcode_area": "NC-09",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC09-20261224-AM",
+      "postcode_area": "NC-09",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC09-20261224-PM",
+      "postcode_area": "NC-09",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC09-20261225-AM",
+      "postcode_area": "NC-09",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC09-20261225-PM",
+      "postcode_area": "NC-09",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC09-20261226-AM",
+      "postcode_area": "NC-09",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC09-20261226-PM",
+      "postcode_area": "NC-09",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC10-20261222-AM",
+      "postcode_area": "NC-10",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC10-20261222-PM",
+      "postcode_area": "NC-10",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC10-20261223-AM",
+      "postcode_area": "NC-10",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC10-20261223-PM",
+      "postcode_area": "NC-10",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC10-20261224-AM",
+      "postcode_area": "NC-10",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC10-20261224-PM",
+      "postcode_area": "NC-10",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC10-20261225-AM",
+      "postcode_area": "NC-10",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC10-20261225-PM",
+      "postcode_area": "NC-10",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC10-20261226-AM",
+      "postcode_area": "NC-10",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC10-20261226-PM",
+      "postcode_area": "NC-10",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC11-20261222-AM",
+      "postcode_area": "NC-11",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC11-20261222-PM",
+      "postcode_area": "NC-11",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC11-20261223-AM",
+      "postcode_area": "NC-11",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC11-20261223-PM",
+      "postcode_area": "NC-11",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC11-20261224-AM",
+      "postcode_area": "NC-11",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC11-20261224-PM",
+      "postcode_area": "NC-11",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC11-20261225-AM",
+      "postcode_area": "NC-11",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC11-20261225-PM",
+      "postcode_area": "NC-11",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC11-20261226-AM",
+      "postcode_area": "NC-11",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC11-20261226-PM",
+      "postcode_area": "NC-11",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC12-20261222-AM",
+      "postcode_area": "NC-12",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC12-20261222-PM",
+      "postcode_area": "NC-12",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC12-20261223-AM",
+      "postcode_area": "NC-12",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC12-20261223-PM",
+      "postcode_area": "NC-12",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC12-20261224-AM",
+      "postcode_area": "NC-12",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC12-20261224-PM",
+      "postcode_area": "NC-12",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC12-20261225-AM",
+      "postcode_area": "NC-12",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC12-20261225-PM",
+      "postcode_area": "NC-12",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC12-20261226-AM",
+      "postcode_area": "NC-12",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC12-20261226-PM",
+      "postcode_area": "NC-12",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC13-20261222-AM",
+      "postcode_area": "NC-13",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC13-20261222-PM",
+      "postcode_area": "NC-13",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC13-20261223-AM",
+      "postcode_area": "NC-13",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC13-20261223-PM",
+      "postcode_area": "NC-13",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC13-20261224-AM",
+      "postcode_area": "NC-13",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC13-20261224-PM",
+      "postcode_area": "NC-13",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC13-20261225-AM",
+      "postcode_area": "NC-13",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC13-20261225-PM",
+      "postcode_area": "NC-13",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC13-20261226-AM",
+      "postcode_area": "NC-13",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC13-20261226-PM",
+      "postcode_area": "NC-13",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC14-20261222-AM",
+      "postcode_area": "NC-14",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC14-20261222-PM",
+      "postcode_area": "NC-14",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC14-20261223-AM",
+      "postcode_area": "NC-14",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC14-20261223-PM",
+      "postcode_area": "NC-14",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC14-20261224-AM",
+      "postcode_area": "NC-14",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC14-20261224-PM",
+      "postcode_area": "NC-14",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC14-20261225-AM",
+      "postcode_area": "NC-14",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC14-20261225-PM",
+      "postcode_area": "NC-14",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC14-20261226-AM",
+      "postcode_area": "NC-14",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC14-20261226-PM",
+      "postcode_area": "NC-14",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC15-20261222-AM",
+      "postcode_area": "NC-15",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC15-20261222-PM",
+      "postcode_area": "NC-15",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC15-20261223-AM",
+      "postcode_area": "NC-15",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC15-20261223-PM",
+      "postcode_area": "NC-15",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC15-20261224-AM",
+      "postcode_area": "NC-15",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC15-20261224-PM",
+      "postcode_area": "NC-15",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC15-20261225-AM",
+      "postcode_area": "NC-15",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC15-20261225-PM",
+      "postcode_area": "NC-15",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC15-20261226-AM",
+      "postcode_area": "NC-15",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC15-20261226-PM",
+      "postcode_area": "NC-15",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC16-20261222-AM",
+      "postcode_area": "NC-16",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC16-20261222-PM",
+      "postcode_area": "NC-16",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC16-20261223-AM",
+      "postcode_area": "NC-16",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC16-20261223-PM",
+      "postcode_area": "NC-16",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC16-20261224-AM",
+      "postcode_area": "NC-16",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC16-20261224-PM",
+      "postcode_area": "NC-16",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC16-20261225-AM",
+      "postcode_area": "NC-16",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC16-20261225-PM",
+      "postcode_area": "NC-16",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC16-20261226-AM",
+      "postcode_area": "NC-16",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC16-20261226-PM",
+      "postcode_area": "NC-16",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC17-20261222-AM",
+      "postcode_area": "NC-17",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC17-20261222-PM",
+      "postcode_area": "NC-17",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC17-20261223-AM",
+      "postcode_area": "NC-17",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC17-20261223-PM",
+      "postcode_area": "NC-17",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC17-20261224-AM",
+      "postcode_area": "NC-17",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC17-20261224-PM",
+      "postcode_area": "NC-17",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC17-20261225-AM",
+      "postcode_area": "NC-17",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC17-20261225-PM",
+      "postcode_area": "NC-17",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC17-20261226-AM",
+      "postcode_area": "NC-17",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC17-20261226-PM",
+      "postcode_area": "NC-17",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC18-20261222-AM",
+      "postcode_area": "NC-18",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC18-20261222-PM",
+      "postcode_area": "NC-18",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC18-20261223-AM",
+      "postcode_area": "NC-18",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC18-20261223-PM",
+      "postcode_area": "NC-18",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC18-20261224-AM",
+      "postcode_area": "NC-18",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC18-20261224-PM",
+      "postcode_area": "NC-18",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC18-20261225-AM",
+      "postcode_area": "NC-18",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC18-20261225-PM",
+      "postcode_area": "NC-18",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC18-20261226-AM",
+      "postcode_area": "NC-18",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC18-20261226-PM",
+      "postcode_area": "NC-18",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC19-20261222-AM",
+      "postcode_area": "NC-19",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC19-20261222-PM",
+      "postcode_area": "NC-19",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC19-20261223-AM",
+      "postcode_area": "NC-19",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC19-20261223-PM",
+      "postcode_area": "NC-19",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC19-20261224-AM",
+      "postcode_area": "NC-19",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC19-20261224-PM",
+      "postcode_area": "NC-19",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC19-20261225-AM",
+      "postcode_area": "NC-19",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC19-20261225-PM",
+      "postcode_area": "NC-19",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC19-20261226-AM",
+      "postcode_area": "NC-19",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC19-20261226-PM",
+      "postcode_area": "NC-19",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC20-20261222-AM",
+      "postcode_area": "NC-20",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC20-20261222-PM",
+      "postcode_area": "NC-20",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC20-20261223-AM",
+      "postcode_area": "NC-20",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC20-20261223-PM",
+      "postcode_area": "NC-20",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC20-20261224-AM",
+      "postcode_area": "NC-20",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC20-20261224-PM",
+      "postcode_area": "NC-20",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC20-20261225-AM",
+      "postcode_area": "NC-20",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC20-20261225-PM",
+      "postcode_area": "NC-20",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC20-20261226-AM",
+      "postcode_area": "NC-20",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC20-20261226-PM",
+      "postcode_area": "NC-20",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC21-20261222-AM",
+      "postcode_area": "NC-21",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC21-20261222-PM",
+      "postcode_area": "NC-21",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC21-20261223-AM",
+      "postcode_area": "NC-21",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC21-20261223-PM",
+      "postcode_area": "NC-21",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC21-20261224-AM",
+      "postcode_area": "NC-21",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC21-20261224-PM",
+      "postcode_area": "NC-21",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC21-20261225-AM",
+      "postcode_area": "NC-21",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC21-20261225-PM",
+      "postcode_area": "NC-21",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC21-20261226-AM",
+      "postcode_area": "NC-21",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC21-20261226-PM",
+      "postcode_area": "NC-21",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC22-20261222-AM",
+      "postcode_area": "NC-22",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC22-20261222-PM",
+      "postcode_area": "NC-22",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC22-20261223-AM",
+      "postcode_area": "NC-22",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC22-20261223-PM",
+      "postcode_area": "NC-22",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC22-20261224-AM",
+      "postcode_area": "NC-22",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC22-20261224-PM",
+      "postcode_area": "NC-22",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC22-20261225-AM",
+      "postcode_area": "NC-22",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC22-20261225-PM",
+      "postcode_area": "NC-22",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC22-20261226-AM",
+      "postcode_area": "NC-22",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC22-20261226-PM",
+      "postcode_area": "NC-22",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC23-20261222-AM",
+      "postcode_area": "NC-23",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC23-20261222-PM",
+      "postcode_area": "NC-23",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC23-20261223-AM",
+      "postcode_area": "NC-23",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC23-20261223-PM",
+      "postcode_area": "NC-23",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC23-20261224-AM",
+      "postcode_area": "NC-23",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC23-20261224-PM",
+      "postcode_area": "NC-23",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC23-20261225-AM",
+      "postcode_area": "NC-23",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC23-20261225-PM",
+      "postcode_area": "NC-23",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC23-20261226-AM",
+      "postcode_area": "NC-23",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC23-20261226-PM",
+      "postcode_area": "NC-23",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC24-20261222-AM",
+      "postcode_area": "NC-24",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC24-20261222-PM",
+      "postcode_area": "NC-24",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC24-20261223-AM",
+      "postcode_area": "NC-24",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC24-20261223-PM",
+      "postcode_area": "NC-24",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC24-20261224-AM",
+      "postcode_area": "NC-24",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC24-20261224-PM",
+      "postcode_area": "NC-24",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC24-20261225-AM",
+      "postcode_area": "NC-24",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC24-20261225-PM",
+      "postcode_area": "NC-24",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC24-20261226-AM",
+      "postcode_area": "NC-24",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC24-20261226-PM",
+      "postcode_area": "NC-24",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC25-20261222-AM",
+      "postcode_area": "NC-25",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC25-20261222-PM",
+      "postcode_area": "NC-25",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC25-20261223-AM",
+      "postcode_area": "NC-25",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC25-20261223-PM",
+      "postcode_area": "NC-25",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC25-20261224-AM",
+      "postcode_area": "NC-25",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC25-20261224-PM",
+      "postcode_area": "NC-25",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC25-20261225-AM",
+      "postcode_area": "NC-25",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC25-20261225-PM",
+      "postcode_area": "NC-25",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC25-20261226-AM",
+      "postcode_area": "NC-25",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC25-20261226-PM",
+      "postcode_area": "NC-25",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC26-20261222-AM",
+      "postcode_area": "NC-26",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC26-20261222-PM",
+      "postcode_area": "NC-26",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC26-20261223-AM",
+      "postcode_area": "NC-26",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC26-20261223-PM",
+      "postcode_area": "NC-26",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC26-20261224-AM",
+      "postcode_area": "NC-26",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC26-20261224-PM",
+      "postcode_area": "NC-26",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC26-20261225-AM",
+      "postcode_area": "NC-26",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC26-20261225-PM",
+      "postcode_area": "NC-26",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC26-20261226-AM",
+      "postcode_area": "NC-26",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC26-20261226-PM",
+      "postcode_area": "NC-26",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC27-20261222-AM",
+      "postcode_area": "NC-27",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC27-20261222-PM",
+      "postcode_area": "NC-27",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC27-20261223-AM",
+      "postcode_area": "NC-27",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC27-20261223-PM",
+      "postcode_area": "NC-27",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC27-20261224-AM",
+      "postcode_area": "NC-27",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC27-20261224-PM",
+      "postcode_area": "NC-27",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC27-20261225-AM",
+      "postcode_area": "NC-27",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC27-20261225-PM",
+      "postcode_area": "NC-27",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC27-20261226-AM",
+      "postcode_area": "NC-27",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC27-20261226-PM",
+      "postcode_area": "NC-27",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC28-20261222-AM",
+      "postcode_area": "NC-28",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC28-20261222-PM",
+      "postcode_area": "NC-28",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC28-20261223-AM",
+      "postcode_area": "NC-28",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC28-20261223-PM",
+      "postcode_area": "NC-28",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC28-20261224-AM",
+      "postcode_area": "NC-28",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC28-20261224-PM",
+      "postcode_area": "NC-28",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC28-20261225-AM",
+      "postcode_area": "NC-28",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC28-20261225-PM",
+      "postcode_area": "NC-28",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC28-20261226-AM",
+      "postcode_area": "NC-28",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC28-20261226-PM",
+      "postcode_area": "NC-28",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC29-20261222-AM",
+      "postcode_area": "NC-29",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC29-20261222-PM",
+      "postcode_area": "NC-29",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC29-20261223-AM",
+      "postcode_area": "NC-29",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC29-20261223-PM",
+      "postcode_area": "NC-29",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC29-20261224-AM",
+      "postcode_area": "NC-29",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC29-20261224-PM",
+      "postcode_area": "NC-29",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC29-20261225-AM",
+      "postcode_area": "NC-29",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC29-20261225-PM",
+      "postcode_area": "NC-29",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC29-20261226-AM",
+      "postcode_area": "NC-29",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC29-20261226-PM",
+      "postcode_area": "NC-29",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC30-20261222-AM",
+      "postcode_area": "NC-30",
+      "date": "2026-12-22",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC30-20261222-PM",
+      "postcode_area": "NC-30",
+      "date": "2026-12-22",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC30-20261223-AM",
+      "postcode_area": "NC-30",
+      "date": "2026-12-23",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC30-20261223-PM",
+      "postcode_area": "NC-30",
+      "date": "2026-12-23",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC30-20261224-AM",
+      "postcode_area": "NC-30",
+      "date": "2026-12-24",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC30-20261224-PM",
+      "postcode_area": "NC-30",
+      "date": "2026-12-24",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC30-20261225-AM",
+      "postcode_area": "NC-30",
+      "date": "2026-12-25",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": false
+    },
+    {
+      "slot_id": "SLOT-NC30-20261225-PM",
+      "postcode_area": "NC-30",
+      "date": "2026-12-25",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC30-20261226-AM",
+      "postcode_area": "NC-30",
+      "date": "2026-12-26",
+      "window": "AM",
+      "start_time": "08:00",
+      "end_time": "13:00",
+      "available": true
+    },
+    {
+      "slot_id": "SLOT-NC30-20261226-PM",
+      "postcode_area": "NC-30",
+      "date": "2026-12-26",
+      "window": "PM",
+      "start_time": "13:00",
+      "end_time": "18:00",
+      "available": false
+    }
+  ]
+}

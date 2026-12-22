@@ -1,0 +1,2523 @@
+{
+  "generated_at": "2026-12-21T06:00:00Z",
+  "customers": [
+    {
+      "customer_id": "NC-100001",
+      "display_name": "Priya Lindqvist",
+      "address": "28 Willowbrook Way, NC-07",
+      "postcode_area": "NC-07",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2027-08-31",
+      "customer_since": "2023-05-12",
+      "open_fault": {
+        "fault_code": "SLOW_EVENING_SPEEDS",
+        "raised_at": "2026-12-20T20:15:00Z",
+        "status": "open"
+      },
+      "fault_history": [
+        {
+          "fault_code": "INTERMITTENT_DROPOUT",
+          "raised_at": "2026-06-14T09:15:00Z",
+          "resolved_at": "2026-06-15T16:40:00Z",
+          "resolution": "line_profile_reset"
+        }
+      ],
+      "offer_history": [
+        {
+          "offer_id": "static_ip",
+          "offer_name": "Static IP Address",
+          "monthly_cost_gbp": 5.0,
+          "offered_at": "2026-05-18T11:20:00Z",
+          "channel": "email",
+          "status": "declined",
+          "reason": "No inbound hosting needed"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "degraded",
+        "led_state": "broadband_flashing_amber",
+        "ont_los_led": "off",
+        "uptime_hours": 184,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-13T14:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900101",
+      "contact_email": "p.lindqvist@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100002",
+      "display_name": "Tomas Brennan",
+      "address": "7 Ashdown Crescent, NC-12",
+      "postcode_area": "NC-12",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2027-09-30",
+      "customer_since": "2022-11-03",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [],
+      "context_facts": [
+        {
+          "key": "dead_zones",
+          "value": "one_room",
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-10T10:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "works_from_home",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-15T10:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "runs_business",
+          "value": false,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-15T10:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 412,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-04T02:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900102",
+      "contact_email": "t.brennan@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100003",
+      "display_name": "Anneke Ross",
+      "address": "41 Harbourview Rise, NC-22",
+      "postcode_area": "NC-22",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2027-10-31",
+      "customer_since": "2024-02-19",
+      "open_fault": {
+        "fault_code": "TOTAL_LOSS_OF_SERVICE",
+        "raised_at": "2026-12-21T01:10:00Z",
+        "status": "open"
+      },
+      "fault_history": [],
+      "offer_history": [],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": false,
+        "wan_link": "down",
+        "led_state": "broadband_solid_red",
+        "ont_los_led": "solid_red",
+        "uptime_hours": 0,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-21T01:15:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900103",
+      "contact_email": "a.ross@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100004",
+      "display_name": "David Okafor",
+      "address": "14 Meadowbank Lane, NC-15",
+      "postcode_area": "NC-15",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2027-11-30",
+      "customer_since": "2023-09-08",
+      "open_fault": {
+        "fault_code": "TOTAL_LOSS_OF_SERVICE",
+        "raised_at": "2026-12-21T03:45:00Z",
+        "status": "open"
+      },
+      "fault_history": [],
+      "offer_history": [
+        {
+          "offer_id": "contract_renewal",
+          "offer_name": "Early Renewal Discount",
+          "monthly_cost_gbp": -3.0,
+          "offered_at": "2025-11-30T11:00:00Z",
+          "channel": "email",
+          "status": "accepted",
+          "reason": "Renewed on current tier"
+        },
+        {
+          "offer_id": "smart_home_bundle",
+          "offer_name": "Smart Home Device Priority",
+          "monthly_cost_gbp": 4.0,
+          "offered_at": "2026-11-01T15:30:00Z",
+          "channel": "app",
+          "status": "declined",
+          "reason": "No smart-home devices"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": false,
+        "wan_link": "down",
+        "led_state": "broadband_solid_red",
+        "ont_los_led": "flashing_red",
+        "uptime_hours": 0,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-21T03:50:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900104",
+      "contact_email": "d.okafor@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100005",
+      "display_name": "Celia Fairchild",
+      "address": "91 Meadowbank Lane, NC-19",
+      "postcode_area": "NC-19",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2028-10-04",
+      "customer_since": "2025-02-08",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "TOTAL_LOSS_OF_SERVICE",
+          "raised_at": "2026-07-07T18:00:00Z",
+          "resolved_at": "2026-07-09T06:00:00Z",
+          "resolution": "dropwire_retermination"
+        }
+      ],
+      "offer_history": [
+        {
+          "offer_id": "evening_boost",
+          "offer_name": "Evening Priority Tier",
+          "monthly_cost_gbp": 6.0,
+          "offered_at": "2026-05-28T03:00:00Z",
+          "channel": "app",
+          "status": "declined",
+          "reason": "Happy with current evening speeds"
+        }
+      ],
+      "context_facts": [
+        {
+          "key": "heavy_evening_use",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-06T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "gaming_household",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-21T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "multiple_users",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-21T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "streaming_heavy",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-26T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "property_size",
+          "value": "small_house",
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-10-22T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 606,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-11-26T00:00:00Z"
+      },
+      "marketing_consent": false,
+      "contact_phone": "+44 7700 900105",
+      "contact_email": "c.fairchild5@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100006",
+      "display_name": "Harriet Ellwood",
+      "address": "74 Willowbrook Way, NC-05",
+      "postcode_area": "NC-05",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2028-01-18",
+      "customer_since": "2025-04-07",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [],
+      "context_facts": [
+        {
+          "key": "works_from_home",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-01T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "runs_business",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-11T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "smart_home",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-12-01T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "property_size",
+          "value": "large_house",
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-10-27T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "dead_zones",
+          "value": "none",
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-10-27T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 475,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-01T11:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900106",
+      "contact_email": "h.ellwood6@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100007",
+      "display_name": "Maren Galloway",
+      "address": "70 Ashdown Crescent, NC-20",
+      "postcode_area": "NC-20",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2028-01-04",
+      "customer_since": "2025-02-02",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "WIFI_DEAD_ZONES",
+          "raised_at": "2026-08-01T21:00:00Z",
+          "resolved_at": "2026-08-04T06:00:00Z",
+          "resolution": "exchange_card_reseat"
+        }
+      ],
+      "offer_history": [],
+      "context_facts": [
+        {
+          "key": "multiple_users",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-16T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "has_children",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-16T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "streaming_heavy",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-12-03T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "dead_zones",
+          "value": "multiple_rooms",
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-12-07T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "property_size",
+          "value": "large_house",
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-11T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 653,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-11-24T01:00:00Z"
+      },
+      "marketing_consent": false,
+      "contact_phone": "+44 7700 900107",
+      "contact_email": "m.galloway7@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100008",
+      "display_name": "Corin Ellwood",
+      "address": "99 Harbourview Rise, NC-26",
+      "postcode_area": "NC-26",
+      "plan": {
+        "plan_id": "broadband_basic",
+        "name": "Essential 36Mbps",
+        "monthly_cost_gbp": 22.0,
+        "tier_rank": 1
+      },
+      "contract_end_date": "2028-08-17",
+      "customer_since": "2025-01-24",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [
+        {
+          "offer_id": "smart_home_bundle",
+          "offer_name": "Smart Home Device Priority",
+          "monthly_cost_gbp": 4.0,
+          "offered_at": "2026-08-07T20:00:00Z",
+          "channel": "email",
+          "status": "declined",
+          "reason": "No smart-home devices"
+        }
+      ],
+      "context_facts": [
+        {
+          "key": "smart_home",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-23T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "multiple_users",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-23T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "works_from_home",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-29T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "heavy_evening_use",
+          "value": false,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-29T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 294,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-09T00:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900108",
+      "contact_email": "c.ellwood8@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100009",
+      "display_name": "Daria Hollis",
+      "address": "106 Silver Birch Close, NC-03",
+      "postcode_area": "NC-03",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2028-03-15",
+      "customer_since": "2023-12-03",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "WIFI_DEAD_ZONES",
+          "raised_at": "2026-02-04T02:00:00Z",
+          "resolved_at": "2026-02-06T06:00:00Z",
+          "resolution": "router_channel_reselection"
+        },
+        {
+          "fault_code": "INTERMITTENT_DROPOUT",
+          "raised_at": "2026-05-06T04:00:00Z",
+          "resolved_at": "2026-05-08T06:00:00Z",
+          "resolution": "exchange_card_reseat"
+        }
+      ],
+      "offer_history": [],
+      "context_facts": [
+        {
+          "key": "has_children",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-10-17T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "multiple_users",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-10-17T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "gaming_household",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-12-02T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "heavy_evening_use",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-12-02T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "dead_zones",
+          "value": "one_room",
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-12-09T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 113,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-16T13:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900109",
+      "contact_email": "d.hollis9@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100010",
+      "display_name": "Sabine Dunmore",
+      "address": "14 Hawthorn Terrace, NC-24",
+      "postcode_area": "NC-24",
+      "plan": {
+        "plan_id": "fibre_ultra",
+        "name": "Fibre Ultra 500Mbps",
+        "monthly_cost_gbp": 49.0,
+        "tier_rank": 4
+      },
+      "contract_end_date": "2027-10-05",
+      "customer_since": "2025-07-01",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "SLOW_EVENING_SPEEDS",
+          "raised_at": "2026-08-08T02:00:00Z",
+          "resolved_at": "2026-08-10T06:00:00Z",
+          "resolution": "exchange_card_reseat"
+        }
+      ],
+      "offer_history": [],
+      "context_facts": [
+        {
+          "key": "has_children",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-11T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 570,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-11-27T12:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900110",
+      "contact_email": "s.dunmore10@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100011",
+      "display_name": "Nolan Dunmore",
+      "address": "39 Millstream Walk, NC-11",
+      "postcode_area": "NC-11",
+      "plan": {
+        "plan_id": "broadband_basic",
+        "name": "Essential 36Mbps",
+        "monthly_cost_gbp": 22.0,
+        "tier_rank": 1
+      },
+      "contract_end_date": "2028-05-22",
+      "customer_since": "2023-12-21",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "SLOW_EVENING_SPEEDS",
+          "raised_at": "2026-05-24T20:00:00Z",
+          "resolved_at": "2026-05-27T06:00:00Z",
+          "resolution": "exchange_card_reseat"
+        }
+      ],
+      "offer_history": [
+        {
+          "offer_id": "wfh_priority",
+          "offer_name": "Work-From-Home Priority",
+          "monthly_cost_gbp": 8.0,
+          "offered_at": "2026-08-04T04:00:00Z",
+          "channel": "email",
+          "status": "declined",
+          "reason": "Employer covers mobile hotspot"
+        }
+      ],
+      "context_facts": [
+        {
+          "key": "runs_business",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-19T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "smart_home",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-21T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 623,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-11-25T07:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900111",
+      "contact_email": "n.dunmore11@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100012",
+      "display_name": "Nadia Winslow",
+      "address": "117 Kestrel Grove, NC-20",
+      "postcode_area": "NC-20",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2028-01-16",
+      "customer_since": "2025-03-12",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [],
+      "context_facts": [
+        {
+          "key": "smart_home",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-26T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 291,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-09T03:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900112",
+      "contact_email": "n.winslow12@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100013",
+      "display_name": "Idris Halstead",
+      "address": "18 Bramblewood Drive, NC-16",
+      "postcode_area": "NC-16",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2027-03-30",
+      "customer_since": "2024-05-19",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "WIFI_DEAD_ZONES",
+          "raised_at": "2026-01-13T03:00:00Z",
+          "resolved_at": "2026-01-13T06:00:00Z",
+          "resolution": "router_channel_reselection"
+        },
+        {
+          "fault_code": "HIGH_LATENCY",
+          "raised_at": "2026-05-24T21:00:00Z",
+          "resolved_at": "2026-05-25T06:00:00Z",
+          "resolution": "dropwire_retermination"
+        }
+      ],
+      "offer_history": [],
+      "context_facts": [
+        {
+          "key": "heavy_evening_use",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-30T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "gaming_household",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-30T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 387,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-05T03:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900113",
+      "contact_email": "i.halstead13@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100014",
+      "display_name": "Talia Whitlock",
+      "address": "97 Coppice Gardens, NC-02",
+      "postcode_area": "NC-02",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2028-09-01",
+      "customer_since": "2025-09-12",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "SLOW_EVENING_SPEEDS",
+          "raised_at": "2026-08-07T10:00:00Z",
+          "resolved_at": "2026-08-08T06:00:00Z",
+          "resolution": "line_profile_reset"
+        },
+        {
+          "fault_code": "LINE_NOISE",
+          "raised_at": "2026-10-29T13:00:00Z",
+          "resolved_at": "2026-10-31T06:00:00Z",
+          "resolution": "router_channel_reselection"
+        }
+      ],
+      "offer_history": [
+        {
+          "offer_id": "family_filter",
+          "offer_name": "Family Content Controls",
+          "monthly_cost_gbp": 0.0,
+          "offered_at": "2026-08-08T20:00:00Z",
+          "channel": "chat",
+          "status": "declined",
+          "reason": "Using device-level controls"
+        }
+      ],
+      "context_facts": [
+        {
+          "key": "multiple_users",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-01T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "streaming_heavy",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-03T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 477,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-01T09:00:00Z"
+      },
+      "marketing_consent": false,
+      "contact_phone": "+44 7700 900114",
+      "contact_email": "t.whitlock14@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100015",
+      "display_name": "Linnea Mercer",
+      "address": "81 Larkspur Avenue, NC-15",
+      "postcode_area": "NC-15",
+      "plan": {
+        "plan_id": "fibre_plus",
+        "name": "Fibre Plus 150Mbps",
+        "monthly_cost_gbp": 36.0,
+        "tier_rank": 3
+      },
+      "contract_end_date": "2028-05-26",
+      "customer_since": "2024-05-23",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "TOTAL_LOSS_OF_SERVICE",
+          "raised_at": "2026-04-23T19:00:00Z",
+          "resolved_at": "2026-04-24T06:00:00Z",
+          "resolution": "router_channel_reselection"
+        }
+      ],
+      "offer_history": [],
+      "context_facts": [
+        {
+          "key": "works_from_home",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-12-06T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "property_size",
+          "value": "flat",
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-12-06T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 215,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-12T07:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900115",
+      "contact_email": "l.mercer15@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100016",
+      "display_name": "Declan Galloway",
+      "address": "62 Oakhaven Road, NC-27",
+      "postcode_area": "NC-27",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2028-04-02",
+      "customer_since": "2024-01-07",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "WIFI_DEAD_ZONES",
+          "raised_at": "2026-03-08T15:00:00Z",
+          "resolved_at": "2026-03-10T06:00:00Z",
+          "resolution": "exchange_card_reseat"
+        }
+      ],
+      "offer_history": [],
+      "context_facts": [
+        {
+          "key": "dead_zones",
+          "value": "one_room",
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-24T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "property_size",
+          "value": "large_house",
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-24T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 360,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-06T06:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900116",
+      "contact_email": "d.galloway16@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100017",
+      "display_name": "Zara Dalton",
+      "address": "58 Fernhill Mews, NC-12",
+      "postcode_area": "NC-12",
+      "plan": {
+        "plan_id": "broadband_basic",
+        "name": "Essential 36Mbps",
+        "monthly_cost_gbp": 22.0,
+        "tier_rank": 1
+      },
+      "contract_end_date": "2028-08-05",
+      "customer_since": "2025-06-06",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [
+        {
+          "offer_id": "static_ip",
+          "offer_name": "Static IP Address",
+          "monthly_cost_gbp": 5.0,
+          "offered_at": "2026-04-22T15:00:00Z",
+          "channel": "app",
+          "status": "declined",
+          "reason": "No inbound hosting needed"
+        }
+      ],
+      "context_facts": [
+        {
+          "key": "has_children",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-18T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "multiple_users",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-18T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 888,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-11-14T06:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900117",
+      "contact_email": "z.dalton17@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100018",
+      "display_name": "Nolan Corbett",
+      "address": "68 Clearwater Court, NC-18",
+      "postcode_area": "NC-18",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2028-06-01",
+      "customer_since": "2024-01-08",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [],
+      "context_facts": [
+        {
+          "key": "dead_zones",
+          "value": "one_room",
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-12-08T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 465,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-01T21:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900118",
+      "contact_email": "n.corbett18@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100019",
+      "display_name": "Celia Stanton",
+      "address": "58 Sunnyside Place, NC-13",
+      "postcode_area": "NC-13",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2028-10-05",
+      "customer_since": "2025-03-20",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "INTERMITTENT_DROPOUT",
+          "raised_at": "2026-03-06T07:00:00Z",
+          "resolved_at": "2026-03-08T06:00:00Z",
+          "resolution": "cabinet_port_swap"
+        }
+      ],
+      "offer_history": [],
+      "context_facts": [
+        {
+          "key": "streaming_heavy",
+          "value": false,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-10-05T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "heavy_evening_use",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-10-25T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 201,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-12T21:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900119",
+      "contact_email": "c.stanton19@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100020",
+      "display_name": "Gideon Vance",
+      "address": "93 Thornfield Street, NC-19",
+      "postcode_area": "NC-19",
+      "plan": {
+        "plan_id": "broadband_basic",
+        "name": "Essential 36Mbps",
+        "monthly_cost_gbp": 22.0,
+        "tier_rank": 1
+      },
+      "contract_end_date": "2027-09-29",
+      "customer_since": "2023-08-10",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [
+        {
+          "offer_id": "wfh_priority",
+          "offer_name": "Work-From-Home Priority",
+          "monthly_cost_gbp": 8.0,
+          "offered_at": "2026-04-13T16:00:00Z",
+          "channel": "app",
+          "status": "declined",
+          "reason": "Employer covers mobile hotspot"
+        }
+      ],
+      "context_facts": [
+        {
+          "key": "heavy_evening_use",
+          "value": false,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-10-12T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "gaming_household",
+          "value": false,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-19T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 86,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-17T16:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900120",
+      "contact_email": "g.vance20@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100021",
+      "display_name": "Celia Halstead",
+      "address": "110 Redwood Way, NC-09",
+      "postcode_area": "NC-09",
+      "plan": {
+        "plan_id": "broadband_basic",
+        "name": "Essential 36Mbps",
+        "monthly_cost_gbp": 22.0,
+        "tier_rank": 1
+      },
+      "contract_end_date": "2027-10-14",
+      "customer_since": "2023-07-14",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "INTERMITTENT_DROPOUT",
+          "raised_at": "2026-04-04T01:00:00Z",
+          "resolved_at": "2026-04-05T06:00:00Z",
+          "resolution": "router_channel_reselection"
+        },
+        {
+          "fault_code": "WIFI_DEAD_ZONES",
+          "raised_at": "2026-09-05T20:00:00Z",
+          "resolved_at": "2026-09-06T06:00:00Z",
+          "resolution": "dropwire_retermination"
+        }
+      ],
+      "offer_history": [],
+      "context_facts": [
+        {
+          "key": "works_from_home",
+          "value": false,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-10-12T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "multiple_users",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-18T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 652,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-11-24T02:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900121",
+      "contact_email": "c.halstead21@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100022",
+      "display_name": "Freya Halstead",
+      "address": "5 Windmill Close, NC-02",
+      "postcode_area": "NC-02",
+      "plan": {
+        "plan_id": "fibre_plus",
+        "name": "Fibre Plus 150Mbps",
+        "monthly_cost_gbp": 36.0,
+        "tier_rank": 3
+      },
+      "contract_end_date": "2027-10-27",
+      "customer_since": "2024-12-19",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [],
+      "context_facts": [
+        {
+          "key": "streaming_heavy",
+          "value": true,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-09-28T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "dead_zones",
+          "value": "multiple_rooms",
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-11-20T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "gaming_household",
+          "value": false,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-10-23T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 899,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-11-13T19:00:00Z"
+      },
+      "marketing_consent": false,
+      "contact_phone": "+44 7700 900122",
+      "contact_email": "f.halstead22@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100023",
+      "display_name": "Theo Alder",
+      "address": "9 Foxglove Rise, NC-01",
+      "postcode_area": "NC-01",
+      "plan": {
+        "plan_id": "broadband_basic",
+        "name": "Essential 36Mbps",
+        "monthly_cost_gbp": 22.0,
+        "tier_rank": 1
+      },
+      "contract_end_date": "2028-03-27",
+      "customer_since": "2025-01-01",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [
+        {
+          "offer_id": "evening_boost",
+          "offer_name": "Evening Priority Tier",
+          "monthly_cost_gbp": 6.0,
+          "offered_at": "2026-04-26T17:00:00Z",
+          "channel": "email",
+          "status": "declined",
+          "reason": "Happy with current evening speeds"
+        }
+      ],
+      "context_facts": [
+        {
+          "key": "streaming_heavy",
+          "value": false,
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-12-09T02:00:00Z",
+          "confidence": 1.0
+        },
+        {
+          "key": "property_size",
+          "value": "small_house",
+          "source_quote": "pre-existing account record",
+          "captured_at": "2026-10-02T02:00:00Z",
+          "confidence": 1.0
+        }
+      ],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 160,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-14T14:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900123",
+      "contact_email": "t.alder23@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100024",
+      "display_name": "Soren Kerrigan",
+      "address": "66 Alderbrook Lane, NC-06",
+      "postcode_area": "NC-06",
+      "plan": {
+        "plan_id": "fibre_ultra",
+        "name": "Fibre Ultra 500Mbps",
+        "monthly_cost_gbp": 49.0,
+        "tier_rank": 4
+      },
+      "contract_end_date": "2028-08-23",
+      "customer_since": "2024-06-15",
+      "open_fault": {
+        "fault_code": "INTERMITTENT_DROPOUT",
+        "raised_at": "2026-12-20T16:00:00Z",
+        "status": "open"
+      },
+      "fault_history": [],
+      "offer_history": [],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "degraded",
+        "led_state": "broadband_flashing_amber",
+        "ont_los_led": "off",
+        "uptime_hours": 15,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-20T15:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900124",
+      "contact_email": "s.kerrigan24@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100025",
+      "display_name": "Rowan Stanton",
+      "address": "102 Stonebridge Walk, NC-01",
+      "postcode_area": "NC-01",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2027-02-25",
+      "customer_since": "2023-09-01",
+      "open_fault": {
+        "fault_code": "SLOW_EVENING_SPEEDS",
+        "raised_at": "2026-12-20T22:00:00Z",
+        "status": "open"
+      },
+      "fault_history": [
+        {
+          "fault_code": "WIFI_DEAD_ZONES",
+          "raised_at": "2026-06-02T03:00:00Z",
+          "resolved_at": "2026-06-02T06:00:00Z",
+          "resolution": "cabinet_port_swap"
+        }
+      ],
+      "offer_history": [],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "degraded",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 59,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-18T19:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900125",
+      "contact_email": "r.stanton25@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100026",
+      "display_name": "Soren Mercer",
+      "address": "100 Hazelwood Drive, NC-06",
+      "postcode_area": "NC-06",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2027-05-29",
+      "customer_since": "2024-05-21",
+      "open_fault": {
+        "fault_code": "TOTAL_LOSS_OF_SERVICE",
+        "raised_at": "2026-12-20T03:00:00Z",
+        "status": "open"
+      },
+      "fault_history": [],
+      "offer_history": [
+        {
+          "offer_id": "static_ip",
+          "offer_name": "Static IP Address",
+          "monthly_cost_gbp": 5.0,
+          "offered_at": "2026-06-26T13:00:00Z",
+          "channel": "app",
+          "status": "declined",
+          "reason": "No inbound hosting needed"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": false,
+        "wan_link": "down",
+        "led_state": "broadband_solid_red",
+        "ont_los_led": "solid_red",
+        "uptime_hours": 0,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-20T18:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900126",
+      "contact_email": "s.mercer26@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100027",
+      "display_name": "Linnea Morland",
+      "address": "27 Riverbend Terrace, NC-19",
+      "postcode_area": "NC-19",
+      "plan": {
+        "plan_id": "fibre_ultra",
+        "name": "Fibre Ultra 500Mbps",
+        "monthly_cost_gbp": 49.0,
+        "tier_rank": 4
+      },
+      "contract_end_date": "2027-12-30",
+      "customer_since": "2023-06-17",
+      "open_fault": {
+        "fault_code": "WIFI_DEAD_ZONES",
+        "raised_at": "2026-12-20T09:00:00Z",
+        "status": "open"
+      },
+      "fault_history": [],
+      "offer_history": [
+        {
+          "offer_id": "smart_home_bundle",
+          "offer_name": "Smart Home Device Priority",
+          "monthly_cost_gbp": 4.0,
+          "offered_at": "2026-10-11T18:00:00Z",
+          "channel": "app",
+          "status": "declined",
+          "reason": "No smart-home devices"
+        },
+        {
+          "offer_id": "static_ip",
+          "offer_name": "Static IP Address",
+          "monthly_cost_gbp": 5.0,
+          "offered_at": "2026-11-11T18:00:00Z",
+          "channel": "email",
+          "status": "accepted",
+          "reason": "Added static IPv4 address"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 700,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-11-22T02:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900127",
+      "contact_email": "l.morland27@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100028",
+      "display_name": "Idris Bramwell",
+      "address": "61 Briarwood Crescent, NC-22",
+      "postcode_area": "NC-22",
+      "plan": {
+        "plan_id": "broadband_basic",
+        "name": "Essential 36Mbps",
+        "monthly_cost_gbp": 22.0,
+        "tier_rank": 1
+      },
+      "contract_end_date": "2028-01-19",
+      "customer_since": "2026-04-22",
+      "open_fault": {
+        "fault_code": "HIGH_LATENCY",
+        "raised_at": "2026-12-21T00:00:00Z",
+        "status": "open"
+      },
+      "fault_history": [],
+      "offer_history": [],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "degraded",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 246,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-11T00:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900128",
+      "contact_email": "i.bramwell28@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100029",
+      "display_name": "Maren Fairchild",
+      "address": "11 Heatherbank Road, NC-30",
+      "postcode_area": "NC-30",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2028-04-22",
+      "customer_since": "2023-06-11",
+      "open_fault": {
+        "fault_code": "LINE_NOISE",
+        "raised_at": "2026-12-20T01:00:00Z",
+        "status": "open"
+      },
+      "fault_history": [
+        {
+          "fault_code": "SLOW_EVENING_SPEEDS",
+          "raised_at": "2026-05-02T06:00:00Z",
+          "resolved_at": "2026-05-04T06:00:00Z",
+          "resolution": "cabinet_port_swap"
+        }
+      ],
+      "offer_history": [
+        {
+          "offer_id": "mesh_upgrade",
+          "offer_name": "Whole-Home Mesh Kit",
+          "monthly_cost_gbp": 5.0,
+          "offered_at": "2026-03-17T04:00:00Z",
+          "channel": "chat",
+          "status": "declined",
+          "reason": "Router repositioned centrally"
+        },
+        {
+          "offer_id": "family_filter",
+          "offer_name": "Family Content Controls",
+          "monthly_cost_gbp": 0.0,
+          "offered_at": "2026-03-28T17:00:00Z",
+          "channel": "app",
+          "status": "accepted",
+          "reason": "Enabled free parental controls"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "degraded",
+        "led_state": "broadband_flashing_amber",
+        "ont_los_led": "flashing_red",
+        "uptime_hours": 3,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-21T03:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900129",
+      "contact_email": "m.fairchild29@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100030",
+      "display_name": "Amara Winslow",
+      "address": "19 Meadowbank Lane, NC-25",
+      "postcode_area": "NC-25",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2027-05-29",
+      "customer_since": "2026-02-18",
+      "open_fault": {
+        "fault_code": "INTERMITTENT_DROPOUT",
+        "raised_at": "2026-12-20T03:00:00Z",
+        "status": "open"
+      },
+      "fault_history": [],
+      "offer_history": [],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "degraded",
+        "led_state": "broadband_flashing_amber",
+        "ont_los_led": "off",
+        "uptime_hours": 15,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-20T15:00:00Z"
+      },
+      "marketing_consent": false,
+      "contact_phone": "+44 7700 900130",
+      "contact_email": "a.winslow30@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100031",
+      "display_name": "Freya Morland",
+      "address": "42 Willowbrook Way, NC-29",
+      "postcode_area": "NC-29",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2027-02-06",
+      "customer_since": "2024-09-18",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "INTERMITTENT_DROPOUT",
+          "raised_at": "2026-10-23T10:00:00Z",
+          "resolved_at": "2026-10-24T06:00:00Z",
+          "resolution": "dropwire_retermination"
+        }
+      ],
+      "offer_history": [
+        {
+          "offer_id": "speed_tier_up",
+          "offer_name": "Next Speed Tier",
+          "monthly_cost_gbp": 8.0,
+          "offered_at": "2026-04-16T23:00:00Z",
+          "channel": "chat",
+          "status": "declined",
+          "reason": "Current bandwidth sufficient"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 341,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-07T01:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900131",
+      "contact_email": "f.morland31@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100032",
+      "display_name": "Orla Renshaw",
+      "address": "19 Ashdown Crescent, NC-30",
+      "postcode_area": "NC-30",
+      "plan": {
+        "plan_id": "broadband_basic",
+        "name": "Essential 36Mbps",
+        "monthly_cost_gbp": 22.0,
+        "tier_rank": 1
+      },
+      "contract_end_date": "2027-02-16",
+      "customer_since": "2023-03-30",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "SLOW_EVENING_SPEEDS",
+          "raised_at": "2026-03-16T06:00:00Z",
+          "resolved_at": "2026-03-17T06:00:00Z",
+          "resolution": "exchange_card_reseat"
+        },
+        {
+          "fault_code": "HIGH_LATENCY",
+          "raised_at": "2026-06-16T05:00:00Z",
+          "resolved_at": "2026-06-18T06:00:00Z",
+          "resolution": "dropwire_retermination"
+        }
+      ],
+      "offer_history": [
+        {
+          "offer_id": "speed_tier_up",
+          "offer_name": "Next Speed Tier",
+          "monthly_cost_gbp": 8.0,
+          "offered_at": "2026-03-29T19:00:00Z",
+          "channel": "app",
+          "status": "declined",
+          "reason": "Current bandwidth sufficient"
+        },
+        {
+          "offer_id": "wfh_priority",
+          "offer_name": "Work-From-Home Priority",
+          "monthly_cost_gbp": 8.0,
+          "offered_at": "2026-08-29T16:00:00Z",
+          "channel": "app",
+          "status": "accepted",
+          "reason": "Added video-call upstream priority"
+        },
+        {
+          "offer_id": "smart_home_bundle",
+          "offer_name": "Smart Home Device Priority",
+          "monthly_cost_gbp": 4.0,
+          "offered_at": "2026-09-06T12:00:00Z",
+          "channel": "email",
+          "status": "declined",
+          "reason": "No smart-home devices"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 77,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-18T01:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900132",
+      "contact_email": "o.renshaw32@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100033",
+      "display_name": "Celia Norwood",
+      "address": "114 Harbourview Rise, NC-30",
+      "postcode_area": "NC-30",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2027-02-09",
+      "customer_since": "2025-07-30",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "SLOW_EVENING_SPEEDS",
+          "raised_at": "2026-04-13T09:00:00Z",
+          "resolved_at": "2026-04-15T06:00:00Z",
+          "resolution": "router_channel_reselection"
+        },
+        {
+          "fault_code": "INTERMITTENT_DROPOUT",
+          "raised_at": "2026-06-05T08:00:00Z",
+          "resolved_at": "2026-06-06T06:00:00Z",
+          "resolution": "cabinet_port_swap"
+        }
+      ],
+      "offer_history": [
+        {
+          "offer_id": "family_filter",
+          "offer_name": "Family Content Controls",
+          "monthly_cost_gbp": 0.0,
+          "offered_at": "2026-08-21T03:00:00Z",
+          "channel": "email",
+          "status": "accepted",
+          "reason": "Enabled free parental controls"
+        },
+        {
+          "offer_id": "speed_tier_up",
+          "offer_name": "Next Speed Tier",
+          "monthly_cost_gbp": 8.0,
+          "offered_at": "2026-09-11T05:00:00Z",
+          "channel": "chat",
+          "status": "declined",
+          "reason": "Current bandwidth sufficient"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 526,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-11-29T08:00:00Z"
+      },
+      "marketing_consent": false,
+      "contact_phone": "+44 7700 900133",
+      "contact_email": "c.norwood33@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100034",
+      "display_name": "Nolan Stanton",
+      "address": "30 Silver Birch Close, NC-12",
+      "postcode_area": "NC-12",
+      "plan": {
+        "plan_id": "fibre_ultra",
+        "name": "Fibre Ultra 500Mbps",
+        "monthly_cost_gbp": 49.0,
+        "tier_rank": 4
+      },
+      "contract_end_date": "2027-02-24",
+      "customer_since": "2023-11-04",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "LINE_NOISE",
+          "raised_at": "2026-03-10T20:00:00Z",
+          "resolved_at": "2026-03-11T06:00:00Z",
+          "resolution": "dropwire_retermination"
+        },
+        {
+          "fault_code": "LINE_NOISE",
+          "raised_at": "2026-10-22T22:00:00Z",
+          "resolved_at": "2026-10-23T06:00:00Z",
+          "resolution": "dropwire_retermination"
+        }
+      ],
+      "offer_history": [],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 249,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-10T21:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900134",
+      "contact_email": "n.stanton34@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100035",
+      "display_name": "Nadia Vale",
+      "address": "36 Hawthorn Terrace, NC-30",
+      "postcode_area": "NC-30",
+      "plan": {
+        "plan_id": "broadband_basic",
+        "name": "Essential 36Mbps",
+        "monthly_cost_gbp": 22.0,
+        "tier_rank": 1
+      },
+      "contract_end_date": "2027-01-25",
+      "customer_since": "2023-03-19",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 121,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-16T05:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900135",
+      "contact_email": "n.vale35@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100036",
+      "display_name": "Verity Stanton",
+      "address": "14 Millstream Walk, NC-04",
+      "postcode_area": "NC-04",
+      "plan": {
+        "plan_id": "fibre_plus",
+        "name": "Fibre Plus 150Mbps",
+        "monthly_cost_gbp": 36.0,
+        "tier_rank": 3
+      },
+      "contract_end_date": "2027-01-28",
+      "customer_since": "2025-08-01",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 670,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-11-23T08:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900136",
+      "contact_email": "v.stanton36@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100037",
+      "display_name": "Talia Quinlan",
+      "address": "20 Kestrel Grove, NC-24",
+      "postcode_area": "NC-24",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2027-01-26",
+      "customer_since": "2025-09-18",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "TOTAL_LOSS_OF_SERVICE",
+          "raised_at": "2026-01-19T00:00:00Z",
+          "resolved_at": "2026-01-19T06:00:00Z",
+          "resolution": "cabinet_port_swap"
+        }
+      ],
+      "offer_history": [],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 812,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-11-17T10:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900137",
+      "contact_email": "t.quinlan37@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100038",
+      "display_name": "Elodie Alder",
+      "address": "58 Bramblewood Drive, NC-10",
+      "postcode_area": "NC-10",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2027-10-19",
+      "customer_since": "2023-06-25",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [
+        {
+          "offer_id": "family_filter",
+          "offer_name": "Family Content Controls",
+          "monthly_cost_gbp": 0.0,
+          "offered_at": "2026-08-30T17:00:00Z",
+          "channel": "chat",
+          "status": "declined",
+          "reason": "Using device-level controls"
+        },
+        {
+          "offer_id": "mesh_upgrade",
+          "offer_name": "Whole-Home Mesh Kit",
+          "monthly_cost_gbp": 5.0,
+          "offered_at": "2026-09-29T04:00:00Z",
+          "channel": "app",
+          "status": "declined",
+          "reason": "Router repositioned centrally"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 294,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-09T00:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900138",
+      "contact_email": "e.alder38@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100039",
+      "display_name": "Harriet Whitlock",
+      "address": "28 Coppice Gardens, NC-22",
+      "postcode_area": "NC-22",
+      "plan": {
+        "plan_id": "broadband_basic",
+        "name": "Essential 36Mbps",
+        "monthly_cost_gbp": 22.0,
+        "tier_rank": 1
+      },
+      "contract_end_date": "2028-09-26",
+      "customer_since": "2025-05-11",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 437,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-03T01:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900139",
+      "contact_email": "h.whitlock39@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100040",
+      "display_name": "Verity Ashford",
+      "address": "108 Larkspur Avenue, NC-23",
+      "postcode_area": "NC-23",
+      "plan": {
+        "plan_id": "broadband_basic",
+        "name": "Essential 36Mbps",
+        "monthly_cost_gbp": 22.0,
+        "tier_rank": 1
+      },
+      "contract_end_date": "2028-01-25",
+      "customer_since": "2025-02-16",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [
+        {
+          "offer_id": "static_ip",
+          "offer_name": "Static IP Address",
+          "monthly_cost_gbp": 5.0,
+          "offered_at": "2026-05-04T17:00:00Z",
+          "channel": "chat",
+          "status": "accepted",
+          "reason": "Added static IPv4 address"
+        },
+        {
+          "offer_id": "mesh_upgrade",
+          "offer_name": "Whole-Home Mesh Kit",
+          "monthly_cost_gbp": 5.0,
+          "offered_at": "2026-11-08T21:00:00Z",
+          "channel": "email",
+          "status": "declined",
+          "reason": "Router repositioned centrally"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 886,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-11-14T08:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900140",
+      "contact_email": "v.ashford40@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100041",
+      "display_name": "Idris Stanton",
+      "address": "75 Oakhaven Road, NC-28",
+      "postcode_area": "NC-28",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2028-09-28",
+      "customer_since": "2024-03-06",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 682,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-11-22T20:00:00Z"
+      },
+      "marketing_consent": false,
+      "contact_phone": "+44 7700 900141",
+      "contact_email": "i.stanton41@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100042",
+      "display_name": "Nolan Whitlock",
+      "address": "40 Fernhill Mews, NC-30",
+      "postcode_area": "NC-30",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2028-05-18",
+      "customer_since": "2025-03-04",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "LINE_NOISE",
+          "raised_at": "2026-03-18T17:00:00Z",
+          "resolved_at": "2026-03-20T06:00:00Z",
+          "resolution": "dropwire_retermination"
+        }
+      ],
+      "offer_history": [
+        {
+          "offer_id": "family_filter",
+          "offer_name": "Family Content Controls",
+          "monthly_cost_gbp": 0.0,
+          "offered_at": "2026-03-20T23:00:00Z",
+          "channel": "chat",
+          "status": "accepted",
+          "reason": "Enabled free parental controls"
+        },
+        {
+          "offer_id": "wfh_priority",
+          "offer_name": "Work-From-Home Priority",
+          "monthly_cost_gbp": 8.0,
+          "offered_at": "2026-04-22T12:00:00Z",
+          "channel": "app",
+          "status": "declined",
+          "reason": "Employer covers mobile hotspot"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 245,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-11T01:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900142",
+      "contact_email": "n.whitlock42@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100043",
+      "display_name": "Gideon Ellwood",
+      "address": "28 Clearwater Court, NC-12",
+      "postcode_area": "NC-12",
+      "plan": {
+        "plan_id": "broadband_basic",
+        "name": "Essential 36Mbps",
+        "monthly_cost_gbp": 22.0,
+        "tier_rank": 1
+      },
+      "contract_end_date": "2028-09-22",
+      "customer_since": "2026-01-24",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [
+        {
+          "offer_id": "evening_boost",
+          "offer_name": "Evening Priority Tier",
+          "monthly_cost_gbp": 6.0,
+          "offered_at": "2026-07-10T17:00:00Z",
+          "channel": "chat",
+          "status": "declined",
+          "reason": "Happy with current evening speeds"
+        },
+        {
+          "offer_id": "static_ip",
+          "offer_name": "Static IP Address",
+          "monthly_cost_gbp": 5.0,
+          "offered_at": "2026-11-04T02:00:00Z",
+          "channel": "email",
+          "status": "accepted",
+          "reason": "Added static IPv4 address"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 415,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-03T23:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900143",
+      "contact_email": "g.ellwood43@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100044",
+      "display_name": "Elodie Calder",
+      "address": "80 Sunnyside Place, NC-12",
+      "postcode_area": "NC-12",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2027-08-30",
+      "customer_since": "2024-04-06",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 909,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-11-13T09:00:00Z"
+      },
+      "marketing_consent": false,
+      "contact_phone": "+44 7700 900144",
+      "contact_email": "e.calder44@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100045",
+      "display_name": "Sabine Calder",
+      "address": "2 Thornfield Street, NC-06",
+      "postcode_area": "NC-06",
+      "plan": {
+        "plan_id": "fibre_plus",
+        "name": "Fibre Plus 150Mbps",
+        "monthly_cost_gbp": 36.0,
+        "tier_rank": 3
+      },
+      "contract_end_date": "2028-08-04",
+      "customer_since": "2026-01-27",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [
+        {
+          "offer_id": "speed_tier_up",
+          "offer_name": "Next Speed Tier",
+          "monthly_cost_gbp": 8.0,
+          "offered_at": "2026-05-11T21:00:00Z",
+          "channel": "app",
+          "status": "accepted",
+          "reason": "Upgraded speed tier"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 266,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-10T04:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900145",
+      "contact_email": "s.calder45@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100046",
+      "display_name": "Orla Solberg",
+      "address": "10 Redwood Way, NC-19",
+      "postcode_area": "NC-19",
+      "plan": {
+        "plan_id": "broadband_basic",
+        "name": "Essential 36Mbps",
+        "monthly_cost_gbp": 22.0,
+        "tier_rank": 1
+      },
+      "contract_end_date": "2027-12-30",
+      "customer_since": "2026-04-19",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "LINE_NOISE",
+          "raised_at": "2026-01-09T18:00:00Z",
+          "resolved_at": "2026-01-10T06:00:00Z",
+          "resolution": "line_profile_reset"
+        },
+        {
+          "fault_code": "WIFI_DEAD_ZONES",
+          "raised_at": "2026-02-28T21:00:00Z",
+          "resolved_at": "2026-03-03T06:00:00Z",
+          "resolution": "router_channel_reselection"
+        },
+        {
+          "fault_code": "WIFI_DEAD_ZONES",
+          "raised_at": "2026-07-31T04:00:00Z",
+          "resolved_at": "2026-08-01T06:00:00Z",
+          "resolution": "cabinet_port_swap"
+        }
+      ],
+      "offer_history": [
+        {
+          "offer_id": "speed_tier_up",
+          "offer_name": "Next Speed Tier",
+          "monthly_cost_gbp": 8.0,
+          "offered_at": "2026-10-07T16:00:00Z",
+          "channel": "app",
+          "status": "accepted",
+          "reason": "Upgraded speed tier"
+        },
+        {
+          "offer_id": "evening_boost",
+          "offer_name": "Evening Priority Tier",
+          "monthly_cost_gbp": 6.0,
+          "offered_at": "2026-11-15T18:00:00Z",
+          "channel": "app",
+          "status": "accepted",
+          "reason": "Added peak-hour priority"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 117,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-16T09:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900146",
+      "contact_email": "o.solberg46@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100047",
+      "display_name": "Talia Ellwood",
+      "address": "36 Windmill Close, NC-03",
+      "postcode_area": "NC-03",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2027-04-16",
+      "customer_since": "2024-03-03",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [
+        {
+          "offer_id": "wfh_priority",
+          "offer_name": "Work-From-Home Priority",
+          "monthly_cost_gbp": 8.0,
+          "offered_at": "2026-06-14T21:00:00Z",
+          "channel": "email",
+          "status": "declined",
+          "reason": "Employer covers mobile hotspot"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 349,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-06T17:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900147",
+      "contact_email": "t.ellwood47@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100048",
+      "display_name": "Harriet Winslow",
+      "address": "94 Foxglove Rise, NC-20",
+      "postcode_area": "NC-20",
+      "plan": {
+        "plan_id": "broadband_basic",
+        "name": "Essential 36Mbps",
+        "monthly_cost_gbp": 22.0,
+        "tier_rank": 1
+      },
+      "contract_end_date": "2028-01-21",
+      "customer_since": "2024-11-24",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [
+        {
+          "offer_id": "contract_renewal",
+          "offer_name": "Early Renewal Discount",
+          "monthly_cost_gbp": -3.0,
+          "offered_at": "2026-09-14T14:00:00Z",
+          "channel": "email",
+          "status": "accepted",
+          "reason": "Renewed on current tier"
+        }
+      ],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 475,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-01T11:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900148",
+      "contact_email": "h.winslow48@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100049",
+      "display_name": "Idris Winslow",
+      "address": "101 Alderbrook Lane, NC-15",
+      "postcode_area": "NC-15",
+      "plan": {
+        "plan_id": "broadband_basic",
+        "name": "Essential 36Mbps",
+        "monthly_cost_gbp": 22.0,
+        "tier_rank": 1
+      },
+      "contract_end_date": "2028-09-05",
+      "customer_since": "2025-10-26",
+      "open_fault": null,
+      "fault_history": [],
+      "offer_history": [],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": true,
+        "wan_link": "up",
+        "led_state": "broadband_solid_green",
+        "ont_los_led": "off",
+        "uptime_hours": 289,
+        "firmware_updating": false,
+        "last_reboot_at": "2026-12-09T05:00:00Z"
+      },
+      "marketing_consent": true,
+      "contact_phone": "+44 7700 900149",
+      "contact_email": "i.winslow49@nimbus-mail.test"
+    },
+    {
+      "customer_id": "NC-100050",
+      "display_name": "Nadia Oakhill",
+      "address": "97 Stonebridge Walk, NC-12",
+      "postcode_area": "NC-12",
+      "plan": {
+        "plan_id": "fibre_standard",
+        "name": "Fibre Standard 67Mbps",
+        "monthly_cost_gbp": 28.0,
+        "tier_rank": 2
+      },
+      "contract_end_date": "2027-08-04",
+      "customer_since": "2023-12-18",
+      "open_fault": null,
+      "fault_history": [
+        {
+          "fault_code": "INTERMITTENT_DROPOUT",
+          "raised_at": "2026-07-13T09:00:00Z",
+          "resolved_at": "2026-07-14T06:00:00Z",
+          "resolution": "dropwire_retermination"
+        }
+      ],
+      "offer_history": [],
+      "context_facts": [],
+      "router": {
+        "model": "Nimbus Hub 4",
+        "online": false,
+        "wan_link": "down",
+        "led_state": "power_flashing_white",
+        "ont_los_led": "off",
+        "uptime_hours": 0,
+        "firmware_updating": true,
+        "last_reboot_at": "2026-12-21T05:54:00Z"
+      },
+      "marketing_consent": false,
+      "contact_phone": "+44 7700 900150",
+      "contact_email": "n.oakhill50@nimbus-mail.test"
+    }
+  ]
+}

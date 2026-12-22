@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: make install
+
+      - name: Lint and format check
+        run: make lint
+
+      - name: Validate deterministic synthetic datasets
+        run: make generate-data CHECK=1
+
+      - name: Export KB and verify offline test suite (no cloud credentials)
+        env:
+          GOOGLE_CLOUD_PROJECT: ""
+          RUNBOOK_RAG_BACKEND: local
+        run: |
+          make export-kb
+          make index-runbooks
+          make test
+
+  terraform-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.9.8"
+
+      - name: Terraform format and validate
+        working-directory: deployment/terraform
+        run: |
+          terraform fmt -check
+          terraform init -backend=false
+          terraform validate

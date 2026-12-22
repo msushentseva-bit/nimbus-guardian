@@ -1,0 +1,83 @@
+[
+  {
+    "offer_id": "evening_boost",
+    "name": "Evening Priority Tier",
+    "description": "Prioritised bandwidth between 18:00 and 23:00.",
+    "monthly_cost_gbp": 6.0,
+    "requires_facts": ["heavy_evening_use"],
+    "boosted_by_facts": ["gaming_household", "multiple_users"],
+    "excluded_if": ["already_on_top_tier"],
+    "requires_approval": true
+  },
+  {
+    "offer_id": "wfh_priority",
+    "name": "Work-From-Home Priority",
+    "description": "Traffic prioritisation for video calls, plus a four-hour fault response target on weekdays.",
+    "monthly_cost_gbp": 8.0,
+    "requires_facts": ["works_from_home"],
+    "boosted_by_facts": ["runs_business"],
+    "excluded_if": [],
+    "requires_approval": true
+  },
+  {
+    "offer_id": "mesh_upgrade",
+    "name": "Whole-Home Mesh Kit",
+    "description": "Two mesh units to remove weak-signal areas.",
+    "monthly_cost_gbp": 5.0,
+    "requires_facts": ["dead_zones"],
+    "boosted_by_facts": ["property_size=large_house"],
+    "excluded_if": ["dead_zones=none"],
+    "requires_approval": true
+  },
+  {
+    "offer_id": "speed_tier_up",
+    "name": "Next Speed Tier",
+    "description": "Move up one speed tier on your current contract.",
+    "monthly_cost_gbp": 8.0,
+    "requires_facts": ["multiple_users"],
+    "boosted_by_facts": ["streaming_heavy", "gaming_household", "has_children"],
+    "excluded_if": ["already_on_top_tier"],
+    "requires_approval": true
+  },
+  {
+    "offer_id": "static_ip",
+    "name": "Static IP Address",
+    "description": "A fixed IP address for remote access and hosted services.",
+    "monthly_cost_gbp": 5.0,
+    "requires_facts": ["runs_business"],
+    "boosted_by_facts": ["smart_home"],
+    "excluded_if": [],
+    "requires_approval": true
+  },
+  {
+    "offer_id": "family_filter",
+    "name": "Family Content Controls",
+    "description": "Per-device content filtering and scheduled downtime.",
+    "monthly_cost_gbp": 0.0,
+    "requires_facts": ["has_children"],
+    "boosted_by_facts": [],
+    "excluded_if": [],
+    "requires_approval": false
+  },
+  {
+    "offer_id": "contract_renewal",
+    "name": "Early Renewal Discount",
+    "description": "Renew early and hold your current price for 18 months.",
+    "monthly_cost_gbp": -3.0,
+    "requires_facts": [],
+    "requires_contract_ending_within_days": 90,
+    "boosted_by_facts": [],
+    "excluded_if": [],
+    "requires_approval": true
+  },
+  {
+    "offer_id": "smart_home_bundle",
+    "name": "Smart Home Device Priority",
+    "description": "Reserved bandwidth for connected devices so they stay responsive under load.",
+    "monthly_cost_gbp": 4.0,
+    "requires_facts": ["smart_home"],
+    "boosted_by_facts": ["multiple_users"],
+    "excluded_if": [],
+    "requires_approval": true
+  }
+]

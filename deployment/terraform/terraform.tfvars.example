@@ -1,0 +1,11 @@
+# Copy to terraform.tfvars (gitignored) and populate with your project values.
+# Never commit real project IDs or secrets.
+
+project_id                = "your-gcp-project-id"
+region                    = "us-east1"
+model_location            = "global"
+service_name              = "nimbus-guardian"
+container_image           = "us-east1-docker.pkg.dev/your-gcp-project-id/nimbus-guardian/app:latest"
+firestore_database        = "(default)"
+firestore_location        = "nam5"
+log_hash_salt_secret_name = "guardian-log-hash-salt"

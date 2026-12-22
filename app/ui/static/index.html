@@ -1,0 +1,1879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Nimbus Connect — Guardian</title>
+<style>
+  :root {
+    /* Back-office dark slate palette */
+    --bo-outer: #0b0e14;
+    --bo-header: #0f141d;
+    --bo-panel: #131926;
+    --bo-card: #171f2e;
+    --bo-card-alt: #1c2638;
+    --bo-line: #263248;
+    --bo-line-soft: #1e293b;
+    --bo-text: #e8eef7;
+    --bo-muted: #93a0b8;
+    --bo-dim: #64748b;
+
+    /* Distinct system identity accents (never red/green) */
+    --sys-cdp: #14b8a6;
+    --sys-oss: #f59e0b;
+    --sys-cvm: #8b5cf6;
+    --accent-blue: #3b82f6;
+
+    /* Strictly semantic status colors */
+    --sem-good: #22c55e;
+    --sem-good-bright: #34c785;
+    --sem-warn: #f0b23a;
+    --sem-bad: #f05d6a;
+
+    /* Customer-facing light chat palette */
+    --cf-zone-bg: #e9eff6;
+    --cf-canvas: #f8fafc;
+    --cf-surface: #ffffff;
+    --cf-line: #dbe3ee;
+    --cf-line-strong: #cbd5e1;
+    --cf-text: #0f172a;
+    --cf-muted: #475569;
+    --cf-dim: #64748b;
+    --cf-brand: #2563eb;
+    --cf-brand-hover: #1d4ed8;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: var(--bo-outer);
+    color: var(--bo-text);
+    font: 13px/1.45 "Inter", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    overflow: hidden;
+  }
+
+  /* Top Demo Bar */
+  header.topbar {
+    padding: 8px 16px;
+    background: var(--bo-header);
+    border-bottom: 1px solid var(--bo-line);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+  }
+  .brand { display: flex; align-items: center; gap: 9px; }
+  .brand-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--accent-blue);
+    box-shadow: 0 0 10px rgba(59, 130, 246, .65);
+  }
+  header.topbar h1 {
+    font-size: 14px;
+    margin: 0;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    color: #f8fafc;
+  }
+  header.topbar .sub {
+    color: var(--bo-muted);
+    font-size: 12px;
+    border-left: 1px solid var(--bo-line);
+    padding-left: 11px;
+  }
+  header.topbar nav {
+    display: flex;
+    gap: 6px;
+    margin-left: 6px;
+    flex-wrap: wrap;
+  }
+  header.topbar nav a {
+    color: var(--bo-muted);
+    text-decoration: none;
+    padding: 3px 9px;
+    font-size: 11.5px;
+    font-weight: 500;
+    border: 1px solid var(--bo-line);
+    border-radius: 999px;
+    background: var(--bo-card);
+    transition: border-color .15s, color .15s, background .15s;
+  }
+  header.topbar nav a:hover {
+    color: #ffffff;
+    border-color: #3e5070;
+  }
+  header.topbar nav a.active {
+    color: #ffffff;
+    border-color: var(--accent-blue);
+    background: rgba(59, 130, 246, .2);
+  }
+  .header-right {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
+  .session-tag {
+    color: var(--bo-muted);
+    font-size: 11.5px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  /* Two-Zone Split: Left Customer-Facing (~32%) | Divider | Right Internal Systems (~68%) */
+  .workspace {
+    flex: 1;
+    display: grid;
+    grid-template-columns: minmax(340px, 32%) 1fr;
+    min-height: 0;
+  }
+
+  .zone {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .zone-bar {
+    height: 27px;
+    padding: 0 13px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    flex-shrink: 0;
+  }
+
+  /* LEFT ZONE: CUSTOMER-FACING · Web Chat (Light Theme) */
+  .zone-customer {
+    background: var(--cf-zone-bg);
+    border-right: 3px solid #94a3b8;
+    padding: 0 11px 11px;
+  }
+  .zone-customer .zone-bar {
+    padding: 0 3px;
+    color: #334155;
+  }
+  .zone-customer .zone-bar .zone-hint {
+    font-weight: 500;
+    letter-spacing: .01em;
+    text-transform: none;
+    color: #64748b;
+    font-size: 11px;
+  }
+
+  .chat-frame {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    background: var(--cf-canvas);
+    color: var(--cf-text);
+    border: 1px solid var(--cf-line-strong);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, .09);
+    overflow: hidden;
+  }
+  .chat-head {
+    padding: 11px 14px;
+    background: var(--cf-surface);
+    border-bottom: 1px solid var(--cf-line);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+  .chat-brand-title {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--cf-text);
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .online-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #15803d;
+    background: #dcfce7;
+    border: 1px solid #bbf7d0;
+    padding: 1.5px 7px;
+    border-radius: 999px;
+  }
+  .online-dot {
+    width: 6.5px;
+    height: 6.5px;
+    border-radius: 50%;
+    background: #16a34a;
+  }
+  .chat-signed-in {
+    font-size: 11.5px;
+    color: var(--cf-muted);
+    margin-top: 2px;
+    font-weight: 500;
+  }
+
+  .chat-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 13px 14px;
+    background: var(--cf-canvas);
+  }
+  .msg {
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+  }
+  .msg.agent {
+    align-items: flex-start;
+    max-width: 87%;
+  }
+  .msg.customer {
+    width: fit-content;
+    max-width: 80%;
+    margin-left: auto;
+    align-items: flex-end;
+  }
+  .msg .who {
+    font-size: 10.5px;
+    font-weight: 600;
+    color: var(--cf-dim);
+    margin-bottom: 3px;
+    padding: 0 2px;
+  }
+  .msg .bubble {
+    width: fit-content;
+    max-width: 100%;
+    padding: 8.5px 12.5px;
+    border-radius: 13px;
+    white-space: pre-wrap;
+    word-break: break-word;
+    line-height: 1.48;
+    font-size: 13px;
+  }
+  .msg.customer .bubble {
+    background: var(--cf-brand);
+    color: #ffffff;
+    border-bottom-right-radius: 4px;
+    box-shadow: 0 1px 3px rgba(37, 99, 235, .24);
+    text-align: left;
+  }
+  .msg.agent .bubble {
+    background: var(--cf-surface);
+    color: var(--cf-text);
+    border: 1px solid var(--cf-line-strong);
+    border-bottom-left-radius: 4px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, .05);
+  }
+  .msg.agent .bubble.status-only {
+    color: var(--cf-muted);
+    background: #f1f5f9;
+    border-color: var(--cf-line);
+    font-style: italic;
+  }
+
+  .confirm-card {
+    margin: 6px 0 12px;
+    max-width: 90%;
+    background: var(--cf-surface);
+    border: 1.5px solid #93c5fd;
+    border-radius: 10px;
+    padding: 10px 12px;
+    box-shadow: 0 2px 8px rgba(37, 99, 235, .08);
+  }
+  .confirm-card .title {
+    font-weight: 700;
+    font-size: 12.5px;
+    color: var(--cf-text);
+    margin-bottom: 3px;
+  }
+  .confirm-card .meta {
+    color: var(--cf-muted);
+    font-size: 11.5px;
+    margin-bottom: 8px;
+  }
+  .confirm-card .row { display: flex; gap: 7px; }
+  .confirm-card .row button { flex: 1; }
+  .confirm-card button.chat-confirm {
+    background: var(--cf-brand);
+    color: #ffffff;
+    border-color: var(--cf-brand);
+  }
+  .confirm-card button.chat-confirm:hover:not(:disabled) {
+    background: var(--cf-brand-hover);
+  }
+  .confirm-card button.chat-cancel {
+    background: #ffffff;
+    color: #b91c1c;
+    border: 1px solid #fca5a5;
+  }
+  .confirm-card button.chat-cancel:hover:not(:disabled) {
+    background: #fef2f2;
+  }
+
+  .composer {
+    display: flex;
+    gap: 8px;
+    padding: 10px 12px;
+    background: var(--cf-surface);
+    border-top: 1px solid var(--cf-line);
+    flex-shrink: 0;
+  }
+  .composer input {
+    flex: 1;
+    padding: 8.5px 11px;
+    border-radius: 8px;
+    border: 1px solid var(--cf-line-strong);
+    background: var(--cf-canvas);
+    color: var(--cf-text);
+    font-size: 13px;
+  }
+  .composer input::placeholder { color: var(--cf-dim); }
+  .composer input:focus {
+    outline: none;
+    background: #ffffff;
+    border-color: var(--cf-brand);
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, .15);
+  }
+  .composer button {
+    background: var(--cf-brand);
+    color: #ffffff;
+    padding: 8.5px 15px;
+    border-radius: 8px;
+  }
+  .composer button:hover:not(:disabled) { background: var(--cf-brand-hover); }
+
+  /* RIGHT ZONE: INTERNAL SYSTEMS · Back-Office View (Dark Slate Workspace) */
+  .zone-internal {
+    background: var(--bo-outer);
+    padding: 0 11px 11px;
+  }
+  .zone-internal .zone-bar {
+    padding: 0 3px;
+    color: #94a3b8;
+  }
+  .zone-internal .zone-bar .zone-legend {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: .02em;
+    text-transform: none;
+    color: var(--bo-muted);
+  }
+  .legend-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 2px;
+    margin-right: 4px;
+    vertical-align: middle;
+  }
+
+  .internal-grid {
+    flex: 1;
+    min-height: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 11px;
+  }
+  .col-split {
+    display: grid;
+    grid-template-rows: 46% 1fr;
+    gap: 11px;
+    min-height: 0;
+  }
+
+  /* Framed Standalone System Cards */
+  .sys-panel {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    background: var(--bo-panel);
+    border: 1px solid var(--bo-line);
+    border-top-width: 3px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .32);
+    overflow: hidden;
+  }
+  .sys-panel.sys-cdp { border-top-color: var(--sys-cdp); }
+  .sys-panel.sys-oss { border-top-color: var(--sys-oss); }
+  .sys-panel.sys-cvm { border-top-color: var(--sys-cvm); }
+
+  .sys-head {
+    padding: 9px 13px;
+    border-bottom: 1px solid var(--bo-line);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+  .sys-cdp .sys-head { background: linear-gradient(90deg, rgba(20, 184, 166, .13), rgba(19, 25, 38, .95) 75%); }
+  .sys-oss .sys-head { background: linear-gradient(90deg, rgba(245, 158, 11, .13), rgba(19, 25, 38, .95) 75%); }
+  .sys-cvm .sys-head { background: linear-gradient(90deg, rgba(139, 92, 246, .15), rgba(19, 25, 38, .95) 75%); }
+
+  .sys-head-left { min-width: 0; }
+  .sys-title-row {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .sys-title {
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    color: #f8fafc;
+  }
+  .sys-tag {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .07em;
+    padding: 1.5px 6.5px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .sys-tag.cdp {
+    color: #5eead4;
+    background: rgba(20, 184, 166, .18);
+    border: 1px solid rgba(20, 184, 166, .45);
+  }
+  .sys-tag.oss {
+    color: #fcd34d;
+    background: rgba(245, 158, 11, .18);
+    border: 1px solid rgba(245, 158, 11, .45);
+  }
+  .sys-tag.cvm {
+    color: #ddd6fe;
+    background: rgba(139, 92, 246, .2);
+    border: 1px solid rgba(139, 92, 246, .48);
+  }
+  .sys-sub {
+    font-size: 11px;
+    color: var(--bo-muted);
+    margin-top: 1.5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .sys-head-right {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-shrink: 0;
+  }
+
+  .panel-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 10px 12px;
+  }
+
+  /* Responsive fallback below 1100px */
+  @media (max-width: 1100px) {
+    body { height: auto; overflow-y: auto; }
+    .workspace { grid-template-columns: 1fr; }
+    .zone-customer { border-right: none; border-bottom: 2px solid #94a3b8; min-height: 460px; }
+    .internal-grid { grid-template-columns: 1fr; }
+    .col-split { grid-template-rows: auto auto; }
+    .sys-panel { min-height: 380px; }
+  }
+
+  /* Shared Buttons */
+  button {
+    padding: 7px 12px;
+    border-radius: 7px;
+    border: 1px solid transparent;
+    background: var(--accent-blue);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity .15s, background .15s;
+  }
+  button.sm { padding: 3.5px 8.5px; font-size: 11px; border-radius: 6px; }
+  button.ghost {
+    background: var(--bo-card-alt);
+    border-color: var(--bo-line);
+    color: var(--bo-text);
+  }
+  button.ghost:hover:not(:disabled) { border-color: #47597a; }
+  button.cancel {
+    background: transparent;
+    border-color: rgba(240, 93, 106, .55);
+    color: #ffb4bc;
+  }
+  button:disabled { opacity: .45; cursor: default; }
+
+  /* Inner Section Blocks, KV Tables & Semantic Badges */
+  .sec-block {
+    background: var(--bo-card);
+    border: 1px solid var(--bo-line);
+    border-radius: 8px;
+    margin-bottom: 8.5px;
+    overflow: hidden;
+    transition: border-color .25s;
+  }
+  .sec-block:last-child { margin-bottom: 0; }
+  @keyframes cardQueryFlash {
+    0% { border-color: var(--sys-oss); box-shadow: 0 0 0 2px rgba(245, 158, 11, .28); background: rgba(245, 158, 11, .09); }
+    100% { border-color: var(--bo-line); box-shadow: none; background: var(--bo-card); }
+  }
+  .sec-block.queried-flash {
+    animation: cardQueryFlash 1.4s ease-out;
+  }
+  .sec-head {
+    padding: 5.5px 10px;
+    background: rgba(255, 255, 255, .025);
+    border-bottom: 1px solid var(--bo-line-soft);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .sec-head-right { display: flex; align-items: center; gap: 5px; }
+  .sec-title {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    color: #b8c4d9;
+  }
+  .sec-body { padding: 7.5px 10px; }
+
+  .kv-grid {
+    display: grid;
+    grid-template-columns: 114px 1fr;
+    row-gap: 4px;
+    column-gap: 10px;
+    font-size: 12px;
+  }
+  .kv-k { color: var(--bo-muted); white-space: nowrap; }
+  .kv-v { color: var(--bo-text); font-weight: 500; min-width: 0; word-break: break-word; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; }
+  .muted { color: var(--bo-muted); font-weight: 400; }
+  .dim-empty { color: var(--bo-dim); font-style: italic; font-weight: 400; }
+
+  .oss-msg {
+    margin-top: 6px;
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-size: 11.5px;
+    background: rgba(240, 93, 106, .1);
+    border-left: 2.5px solid var(--sem-bad);
+    color: #ffd4d9;
+  }
+
+  /* Semantic & Neutral Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 10.5px;
+    font-weight: 600;
+    padding: 1.5px 7px;
+    border-radius: 999px;
+    border: 1px solid var(--bo-line);
+    background: var(--bo-card-alt);
+    color: var(--bo-muted);
+    white-space: nowrap;
+  }
+  .badge.good {
+    border-color: rgba(52, 199, 133, .48);
+    color: #8ef0c0;
+    background: rgba(52, 199, 133, .12);
+  }
+  .badge.warn {
+    border-color: rgba(240, 178, 58, .48);
+    color: #ffd98e;
+    background: rgba(240, 178, 58, .13);
+  }
+  .badge.bad {
+    border-color: rgba(240, 93, 106, .52);
+    color: #ffb3ba;
+    background: rgba(240, 93, 106, .13);
+  }
+  .badge.teal {
+    border-color: rgba(20, 184, 166, .5);
+    color: #7ef3e3;
+    background: rgba(20, 184, 166, .14);
+  }
+  .badge.info {
+    border-color: rgba(59, 130, 246, .5);
+    color: #b4d2ff;
+    background: rgba(59, 130, 246, .15);
+  }
+  .badge.violet {
+    border-color: rgba(139, 92, 246, .5);
+    color: #ddd6fe;
+    background: rgba(139, 92, 246, .15);
+  }
+  .badge.subtle {
+    font-size: 10px;
+    font-weight: 500;
+    padding: 1px 6px;
+    color: var(--bo-muted);
+    border-color: var(--bo-line);
+    background: rgba(255, 255, 255, .02);
+  }
+  .badge.light-good {
+    border-color: #86efac;
+    color: #166534;
+    background: #dcfce7;
+  }
+  .badge.light-bad {
+    border-color: #fca5a5;
+    color: #991b1b;
+    background: #fee2e2;
+  }
+
+  @keyframes pulseQuery {
+    0%, 100% { opacity: 1; }
+    50% { opacity: .45; }
+  }
+  .badge.querying {
+    border-color: rgba(245, 158, 11, .65);
+    color: #fde68a;
+    background: rgba(245, 158, 11, .18);
+    animation: pulseQuery 1s ease-in-out infinite;
+  }
+
+  /* Compact Tables */
+  table.compact {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11.5px;
+  }
+  table.compact th {
+    text-align: left;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: .05em;
+    color: var(--bo-muted);
+    font-weight: 600;
+    padding: 4px 6px;
+    border-bottom: 1px solid var(--bo-line);
+  }
+  table.compact td {
+    padding: 5px 6px;
+    border-bottom: 1px solid var(--bo-line-soft);
+    vertical-align: top;
+  }
+  table.compact tr:last-child td { border-bottom: none; }
+
+  /* Sentiment SVG Chart Container */
+  .sentiment-chart-wrap {
+    width: 100%;
+    padding-top: 2px;
+  }
+  .sentiment-svg {
+    display: block;
+    width: 100%;
+    height: 84px;
+    overflow: visible;
+  }
+
+  /* 10 Customer Context Slots */
+  .slot-group-label {
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    color: var(--bo-dim);
+    margin: 7px 0 4px;
+  }
+  .slot-group-label:first-child { margin-top: 0; }
+  .ctx-slot {
+    padding: 5px 8px;
+    border-radius: 6px;
+    margin-bottom: 4px;
+    font-size: 11.5px;
+  }
+  .ctx-slot.empty {
+    border: 1px dashed var(--bo-line);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--bo-dim);
+  }
+  .ctx-slot.filled {
+    border: 1px solid var(--bo-line);
+    border-left: 2.5px solid var(--sys-cdp);
+    background: rgba(20, 184, 166, .04);
+  }
+  @keyframes slotFlash {
+    from { background: rgba(52, 199, 133, .24); border-left-color: var(--sem-good-bright); }
+    to { background: rgba(20, 184, 166, .04); border-left-color: var(--sem-good-bright); }
+  }
+  .ctx-slot.fresh {
+    border-left-color: var(--sem-good-bright);
+    animation: slotFlash 1.6s ease-out;
+  }
+  .ctx-slot .row-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
+  .ctx-slot .k { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: #7ef3e3; font-size: 11px; }
+  .ctx-slot.empty .k { color: var(--bo-muted); }
+  .ctx-slot .val { font-weight: 600; color: var(--bo-text); margin-left: 6px; }
+  .ctx-slot .quote { font-size: 11px; color: var(--bo-muted); font-style: italic; margin-top: 2px; }
+
+  /* CVM Status Bar & Next Best Offers */
+  .cvm-status {
+    padding: 7px 10px;
+    border-radius: 8px;
+    margin-bottom: 8.5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-size: 11.5px;
+  }
+  .cvm-status.blocked {
+    background: rgba(240, 93, 106, .12);
+    border: 1px solid rgba(240, 93, 106, .45);
+    color: #ffc2c8;
+  }
+  .cvm-status.open {
+    background: rgba(52, 199, 133, .11);
+    border: 1px solid rgba(52, 199, 133, .42);
+    color: #9af2c8;
+  }
+  .cvm-status .mode-title { font-weight: 700; letter-spacing: .04em; }
+  .cvm-status .mode-sub { font-size: 11px; opacity: .92; }
+
+  .nbo-card {
+    background: var(--bo-card-alt);
+    border: 1px solid var(--bo-line);
+    border-radius: 7px;
+    padding: 9px 10px;
+    margin-bottom: 7px;
+  }
+  .nbo-card:last-child { margin-bottom: 0; }
+  .nbo-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; }
+  .nbo-title { font-weight: 600; font-size: 12.5px; color: #f8fafc; }
+  .nbo-rank {
+    display: inline-block;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 10.5px;
+    color: #c4b5fd;
+    margin-right: 5px;
+  }
+  .nbo-price { color: #fde68a; font-weight: 600; font-size: 11.5px; margin: 2px 0 4px; }
+  .nbo-desc { font-size: 11.5px; color: var(--bo-muted); margin-bottom: 6px; }
+  .chip-row { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 10.5px;
+    padding: 1.5px 6.5px;
+    border-radius: 999px;
+    background: #232f45;
+    border: 1px solid #2e3d59;
+    color: #c5d1e6;
+  }
+  .nbo-quote {
+    font-size: 11px;
+    font-style: italic;
+    color: var(--bo-muted);
+    border-left: 2px solid var(--sys-cvm);
+    padding-left: 7px;
+    margin-top: 5px;
+  }
+  .nbo-actions { display: flex; gap: 6px; margin-top: 7px; }
+  .nbo-actions button { flex: 1; }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-dot"></span>
+    <h1>Nimbus Connect — Guardian</h1>
+  </div>
+  <span class="sub">Guardian — Live Demo &amp; Context Inspector</span>
+  <nav id="fixtures">
+    <a href="?customer=NC-100004" data-id="NC-100004">NC-100004 (E2E Demo)</a>
+    <a href="?customer=NC-100001" data-id="NC-100001">NC-100001 (Outage)</a>
+    <a href="?customer=NC-100002" data-id="NC-100002">NC-100002 (Clean)</a>
+    <a href="?customer=NC-100003" data-id="NC-100003">NC-100003 (Unsafe)</a>
+  </nav>
+  <div class="header-right">
+    <button class="ghost sm" id="reset-demo-btn" type="button" style="display:none">
+      Reset demo
+    </button>
+    <span class="session-tag">Session: <span id="sid"></span></span>
+  </div>
+</header>
+
+<div class="workspace">
+  <!-- LEFT ZONE: CUSTOMER-FACING · Web Chat (Light Consumer App) -->
+  <div class="zone zone-customer">
+    <div class="zone-bar">
+      <span>CUSTOMER-FACING · Web Chat</span>
+      <span class="zone-hint">Customer View</span>
+    </div>
+    <section class="chat-frame">
+      <div class="chat-head">
+        <div>
+          <div class="chat-brand-title">
+            <span>Nimbus Connect Support</span>
+            <span class="online-pill"><span class="online-dot"></span>Online</span>
+          </div>
+          <div class="chat-signed-in" id="signed-in">Signed in as —</div>
+        </div>
+      </div>
+      <div class="chat-body" id="chat"></div>
+      <form class="composer" id="form">
+        <input id="input" autocomplete="off" placeholder="Type a message to Nimbus Connect Support…" />
+        <button id="send" type="submit">Send</button>
+      </form>
+    </section>
+  </div>
+
+  <!-- RIGHT ZONE: INTERNAL SYSTEMS · Back-Office View (3 Framed Enterprise Cards) -->
+  <div class="zone zone-internal">
+    <div class="zone-bar">
+      <span>INTERNAL SYSTEMS · Back-Office View</span>
+      <div class="zone-legend">
+        <span><span class="legend-dot" style="background:#14b8a6"></span>CDP</span>
+        <span><span class="legend-dot" style="background:#f59e0b"></span>OSS / NW</span>
+        <span><span class="legend-dot" style="background:#8b5cf6"></span>CVM</span>
+      </div>
+    </div>
+
+    <div class="internal-grid">
+      <!-- SYSTEM 1: UNIFIED CUSTOMER DATA (Teal CDP Card) -->
+      <section class="sys-panel sys-cdp">
+        <div class="sys-head">
+          <div class="sys-head-left">
+            <div class="sys-title-row">
+              <span class="sys-title">Unified Customer Data</span>
+              <span class="sys-tag cdp">CDP</span>
+            </div>
+            <div class="sys-sub">Customer 360 &amp; Memory</div>
+          </div>
+        </div>
+        <div class="panel-body">
+          <div class="sec-block">
+            <div class="sec-head">
+              <span class="sec-title">1 · Customer Data</span>
+              <span class="badge subtle">PII masked from LLM</span>
+            </div>
+            <div class="sec-body" id="cdp-customer"></div>
+          </div>
+
+          <div class="sec-block">
+            <div class="sec-head"><span class="sec-title">2 · Product Data</span></div>
+            <div class="sec-body" id="cdp-product"></div>
+          </div>
+
+          <div class="sec-block">
+            <div class="sec-head">
+              <span class="sec-title">3 · Service History</span>
+              <span class="badge" id="cdp-ticket-badge">—</span>
+            </div>
+            <div class="sec-body" id="cdp-service"></div>
+          </div>
+
+          <div class="sec-block">
+            <div class="sec-head">
+              <span class="sec-title">4 · Sentiment Trend</span>
+              <div class="sec-head-right">
+                <span class="badge" id="cdp-sentiment-badge">Awaiting</span>
+                <span class="badge subtle" id="cdp-sentiment-trend" style="display:none"></span>
+              </div>
+            </div>
+            <div class="sec-body" id="cdp-sentiment"></div>
+          </div>
+
+          <div class="sec-block">
+            <div class="sec-head">
+              <span class="sec-title">5 · Customer Context</span>
+              <span class="badge teal" id="cdp-ctx-count">0 / 10 populated</span>
+            </div>
+            <div class="sec-body" id="cdp-context"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- COLUMN 3 SPLIT: SYSTEM 2 (OSS / NW) + SYSTEM 3 (CVM) -->
+      <div class="col-split">
+        <!-- SYSTEM 2: NETWORK DATA (Amber OSS / NW Card) -->
+        <section class="sys-panel sys-oss">
+          <div class="sys-head">
+            <div class="sys-head-left">
+              <div class="sys-title-row">
+                <span class="sys-title">Network Data</span>
+                <span class="sys-tag oss">OSS / NW</span>
+              </div>
+              <div class="sys-sub">Live Area &amp; Device Telemetry · <span id="net-address">—</span></div>
+            </div>
+            <div class="sys-head-right">
+              <button class="ghost sm" id="resolve-fault-btn" type="button" style="display:none">
+                Simulate: Fault Resolved
+              </button>
+            </div>
+          </div>
+          <div class="panel-body">
+            <div class="sec-block" id="net-area-card">
+              <div class="sec-head">
+                <span class="sec-title">Area / Mass Outage</span>
+                <div class="sec-head-right">
+                  <span class="badge" id="net-area-status">—</span>
+                  <span class="badge subtle" id="net-area-query" style="display:none"></span>
+                </div>
+              </div>
+              <div class="sec-body" id="net-area-body"></div>
+            </div>
+
+            <div class="sec-block" id="net-router-card">
+              <div class="sec-head">
+                <span class="sec-title">Line, ONT &amp; Router Telemetry</span>
+                <div class="sec-head-right">
+                  <span class="badge" id="net-router-status">—</span>
+                  <span class="badge subtle" id="net-router-query" style="display:none"></span>
+                </div>
+              </div>
+              <div class="sec-body" id="net-router-body"></div>
+            </div>
+
+            <div class="sec-block" id="net-kb-card">
+              <div class="sec-head">
+                <span class="sec-title">SOP &amp; KB Strip</span>
+                <span class="badge subtle" id="net-kb-query" style="display:none"></span>
+              </div>
+              <div class="sec-body" id="net-kb-body"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SYSTEM 3: CUSTOMER VALUE MANAGEMENT (Violet CVM Card) -->
+        <section class="sys-panel sys-cvm">
+          <div class="sys-head">
+            <div class="sys-head-left">
+              <div class="sys-title-row">
+                <span class="sys-title">Customer Value Management</span>
+                <span class="sys-tag cvm">CVM</span>
+              </div>
+              <div class="sys-sub">Next Best Offer &amp; Feedback Loop</div>
+            </div>
+            <div class="sys-head-right">
+              <span class="badge subtle" id="cvm-summary">0 accepted · 0 declined</span>
+            </div>
+          </div>
+          <div class="panel-body">
+            <div class="cvm-status blocked" id="cvm-bar">
+              <div>
+                <div class="mode-title" id="cvm-mode">—</div>
+                <div class="mode-sub" id="cvm-reason">—</div>
+              </div>
+              <span class="badge" id="cvm-consent">Consent: —</span>
+            </div>
+
+            <div class="sec-block">
+              <div class="sec-head">
+                <span class="sec-title">Next Best Offers</span>
+                <span class="badge violet" id="cvm-nbo-count">0 matched</span>
+              </div>
+              <div class="sec-body" id="cvm-nbo"></div>
+            </div>
+
+            <div class="sec-block">
+              <div class="sec-head">
+                <span class="sec-title">Offer History (Feedback Loop)</span>
+              </div>
+              <div class="sec-body" id="cvm-history"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const SVG_NS = "http://www.w3.org/2000/svg";
+const CUSTOMER_ID = new URLSearchParams(location.search).get("customer") || "NC-100004";
+const SESSION_ID = "s-" + Math.random().toString(36).slice(2, 10);
+document.getElementById("sid").textContent = SESSION_ID;
+document.querySelectorAll("#fixtures a").forEach((a) => {
+  if (a.dataset.id === CUSTOMER_ID) a.classList.add("active");
+});
+
+const chatEl = document.getElementById("chat");
+const form = document.getElementById("form");
+const input = document.getElementById("input");
+const sendBtn = document.getElementById("send");
+const resolveFaultBtn = document.getElementById("resolve-fault-btn");
+const resetDemoBtn = document.getElementById("reset-demo-btn");
+const freshKeys = new Set();
+const renderedConfirmationIds = new Set();
+
+function el(tag, className, text) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function svgEl(tag, attrs) {
+  const node = document.createElementNS(SVG_NS, tag);
+  if (attrs) {
+    for (const [k, v] of Object.entries(attrs)) {
+      node.setAttribute(k, String(v));
+    }
+  }
+  return node;
+}
+
+function formatGbp(amount) {
+  const sign = amount < 0 ? "-" : "";
+  return `${sign}£${Math.abs(amount).toFixed(2)}/mo`;
+}
+
+function shortDate(iso) {
+  if (!iso) return "—";
+  return String(iso).slice(0, 10);
+}
+
+function flashCard(cardId) {
+  const node = document.getElementById(cardId);
+  if (!node) return;
+  node.classList.remove("queried-flash");
+  void node.offsetWidth;
+  node.classList.add("queried-flash");
+}
+
+function kvGrid(rows) {
+  const grid = el("div", "kv-grid");
+  for (const [label, valueNodeOrStr] of rows) {
+    grid.appendChild(el("div", "kv-k", label));
+    const vWrap = el("div", "kv-v");
+    if (valueNodeOrStr instanceof Node) {
+      vWrap.appendChild(valueNodeOrStr);
+    } else {
+      vWrap.textContent = String(valueNodeOrStr);
+    }
+    grid.appendChild(vWrap);
+  }
+  return grid;
+}
+
+function sentimentBadgeClass(label) {
+  if (label === "Frustrated") return "badge bad";
+  if (label === "Concerned") return "badge warn";
+  if (label === "Relieved") return "badge teal";
+  if (label === "Positive") return "badge good";
+  return "badge";
+}
+
+function sentimentDotColor(score, label) {
+  const s = typeof score === "number" ? score : (
+    label === "Frustrated" ? -2
+      : label === "Concerned" ? -1
+        : label === "Relieved" ? 1
+          : label === "Positive" ? 2 : 0
+  );
+  if (s <= -2) return "#f05d6a";
+  if (s === -1) return "#f0b23a";
+  if (s === 1) return "#14b8a6";
+  if (s >= 2) return "#34c785";
+  return "#94a3b8";
+}
+
+function computeLocalTrendLabel(history) {
+  if (!history || !history.length) return { dir: "awaiting", text: "" };
+  if (history.length === 1) return { dir: "steady", text: "→ Steady" };
+  const prev = Number(history[history.length - 2].score ?? 0);
+  const curr = Number(history[history.length - 1].score ?? 0);
+  if (curr < prev) return { dir: "dipping", text: "↘ Dipping" };
+  if (curr > prev) return { dir: "improving", text: "↗ Improving" };
+  return { dir: "steady", text: "→ Steady" };
+}
+
+function bubble(role, text, isStatus) {
+  const wrap = el("div", "msg " + role);
+  wrap.appendChild(el("div", "who", role === "customer" ? "You" : "Nimbus Connect Support"));
+  const body = el("div", "bubble" + (isStatus ? " status-only" : ""), text);
+  wrap.appendChild(body);
+  chatEl.appendChild(wrap);
+  chatEl.scrollTop = chatEl.scrollHeight;
+  return body;
+}
+
+function renderInlineConfirmation(conf) {
+  if (!conf || !conf.confirmation_id) return;
+  if (renderedConfirmationIds.has(conf.confirmation_id)) return;
+  renderedConfirmationIds.add(conf.confirmation_id);
+
+  const card = el("div", "confirm-card");
+  card.dataset.confirmationId = conf.confirmation_id;
+  card.appendChild(el("div", "title", `Confirm: ${conf.title}`));
+  const detail = conf.kind === "engineer_booking"
+    ? `${conf.slot_window || conf.slot_id || "Appointment slot"} · ${conf.description}`
+    : `${formatGbp(conf.monthly_cost_gbp)} · ${conf.description}`;
+  card.appendChild(el("div", "meta", detail));
+
+  const row = el("div", "row");
+  const confirmBtn = el("button", "sm chat-confirm", "Confirm");
+  confirmBtn.type = "button";
+  const cancelBtn = el("button", "sm chat-cancel", conf.kind === "offer" ? "Decline" : "Cancel");
+  cancelBtn.type = "button";
+
+  async function submitDecision(confirmed) {
+    confirmBtn.disabled = true;
+    cancelBtn.disabled = true;
+    const ok = await decideConfirmation(conf.confirmation_id, confirmed);
+    if (ok) {
+      row.replaceChildren(
+        el(
+          "span",
+          "badge " + (confirmed ? "light-good" : "light-bad"),
+          confirmed ? (conf.kind === "offer" ? "Accepted" : "Confirmed") : "Declined"
+        )
+      );
+    } else {
+      confirmBtn.disabled = false;
+      cancelBtn.disabled = false;
+    }
+  }
+
+  confirmBtn.addEventListener("click", () => submitDecision(true));
+  cancelBtn.addEventListener("click", () => submitDecision(false));
+  row.append(confirmBtn, cancelBtn);
+  card.appendChild(row);
+  chatEl.appendChild(card);
+  chatEl.scrollTop = chatEl.scrollHeight;
+}
+
+async function decideConfirmation(confirmationId, confirmed) {
+  const res = await fetch(`/confirmations/${encodeURIComponent(confirmationId)}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ confirmed }),
+  });
+  if (!res.ok) return false;
+  await refreshContext();
+  return true;
+}
+
+function renderSentiment(currentLabel, history, serverTrendDir, serverTrendLabel) {
+  const badge = document.getElementById("cdp-sentiment-badge");
+  const trendBadge = document.getElementById("cdp-sentiment-trend");
+  const box = document.getElementById("cdp-sentiment");
+  box.replaceChildren();
+
+  const W = 336;
+  const H = 84;
+  const padL = 30;
+  const padR = 12;
+  const padT = 10;
+  const padB = 18;
+  const plotW = W - padL - padR;
+  const plotH = H - padT - padB;
+  const yForScore = (sc) => {
+    const clamped = Math.max(-2, Math.min(2, Number(sc) || 0));
+    return padT + ((2 - clamped) / 4) * plotH;
+  };
+  const yZero = yForScore(0);
+
+  const svg = svgEl("svg", {
+    class: "sentiment-svg",
+    viewBox: `0 0 ${W} ${H}`,
+    preserveAspectRatio: "none",
+    role: "img",
+    "aria-label": "Customer sentiment trend across turns",
+  });
+
+  // Soft positive (>0) and negative (<0) background bands
+  svg.appendChild(svgEl("rect", {
+    x: padL, y: padT, width: plotW, height: yZero - padT,
+    fill: "rgba(52, 199, 133, 0.055)", rx: 2,
+  }));
+  svg.appendChild(svgEl("rect", {
+    x: padL, y: yZero, width: plotW, height: (padT + plotH) - yZero,
+    fill: "rgba(240, 93, 106, 0.055)", rx: 2,
+  }));
+
+  // Horizontal gridlines (-2, -1, +1, +2) + dashed 0 Neutral baseline
+  for (const sc of [2, 1, -1, -2]) {
+    const y = yForScore(sc);
+    svg.appendChild(svgEl("line", {
+      x1: padL, y1: y, x2: W - padR, y2: y,
+      stroke: "#222d42", "stroke-width": 1,
+    }));
+  }
+  svg.appendChild(svgEl("line", {
+    x1: padL, y1: yZero, x2: W - padR, y2: yZero,
+    stroke: "#4b5b78", "stroke-width": 1.1, "stroke-dasharray": "3 3",
+  }));
+
+  // Tiny Pos / Neu / Neg Y-axis labels
+  for (const [sc, txt] of [[2, "Pos"], [0, "Neu"], [-2, "Neg"]]) {
+    const t = svgEl("text", {
+      x: 2, y: yForScore(sc) + 3,
+      fill: "#7f8da6", "font-size": "8.5", "font-weight": "600",
+    });
+    t.textContent = txt;
+    svg.appendChild(t);
+  }
+
+  if (!currentLabel || !history || !history.length) {
+    badge.className = "badge";
+    badge.textContent = "Awaiting";
+    trendBadge.style.display = "none";
+    trendBadge.textContent = "";
+
+    const emptyTxt = svgEl("text", {
+      x: padL + plotW / 2,
+      y: yZero + 3.5,
+      "text-anchor": "middle",
+      fill: "#64748b",
+      "font-size": "10",
+      "font-style": "italic",
+    });
+    emptyTxt.textContent = "Awaiting first customer message";
+    svg.appendChild(emptyTxt);
+
+    const wrap = el("div", "sentiment-chart-wrap");
+    wrap.appendChild(svg);
+    box.appendChild(wrap);
+    return;
+  }
+
+  badge.className = sentimentBadgeClass(currentLabel);
+  badge.textContent = currentLabel;
+
+  const fallbackTrend = computeLocalTrendLabel(history);
+  const tDir = serverTrendDir || fallbackTrend.dir;
+  const tText = (serverTrendLabel && serverTrendLabel !== "Awaiting")
+    ? serverTrendLabel
+    : fallbackTrend.text;
+
+  if (tText) {
+    trendBadge.style.display = "inline-flex";
+    trendBadge.className = "badge " + (
+      tDir === "dipping" ? "bad" : (tDir === "improving" ? "good" : "subtle")
+    );
+    trendBadge.textContent = tText;
+  } else {
+    trendBadge.style.display = "none";
+  }
+
+  const n = history.length;
+  const coords = history.map((pt, idx) => {
+    const sc = typeof pt.score === "number" ? pt.score : (
+      pt.label === "Frustrated" ? -2
+        : pt.label === "Concerned" ? -1
+          : pt.label === "Relieved" ? 1
+            : pt.label === "Positive" ? 2 : 0
+    );
+    const x = n === 1
+      ? padL + 18
+      : padL + 10 + (idx / (n - 1)) * (plotW - 20);
+    const y = yForScore(sc);
+    return { x, y, sc, pt };
+  });
+
+  // Area fill clipped above 0 (green) and below 0 (red) when >= 2 turns
+  if (coords.length >= 2) {
+    const defs = svgEl("defs");
+    const clipPos = svgEl("clipPath", { id: "sent-clip-pos" });
+    clipPos.appendChild(svgEl("rect", { x: padL, y: padT, width: plotW, height: yZero - padT }));
+    const clipNeg = svgEl("clipPath", { id: "sent-clip-neg" });
+    clipNeg.appendChild(svgEl("rect", { x: padL, y: yZero, width: plotW, height: (padT + plotH) - yZero }));
+    defs.append(clipPos, clipNeg);
+    svg.appendChild(defs);
+
+    const polyPts = [
+      `${coords[0].x.toFixed(1)},${yZero.toFixed(1)}`,
+      ...coords.map((c) => `${c.x.toFixed(1)},${c.y.toFixed(1)}`),
+      `${coords[coords.length - 1].x.toFixed(1)},${yZero.toFixed(1)}`,
+    ].join(" ");
+
+    svg.appendChild(svgEl("polygon", {
+      points: polyPts,
+      fill: "rgba(52, 199, 133, 0.16)",
+      "clip-path": "url(#sent-clip-pos)",
+    }));
+    svg.appendChild(svgEl("polygon", {
+      points: polyPts,
+      fill: "rgba(240, 93, 106, 0.17)",
+      "clip-path": "url(#sent-clip-neg)",
+    }));
+
+    svg.appendChild(svgEl("polyline", {
+      points: coords.map((c) => `${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(" "),
+      fill: "none",
+      stroke: "#cbd5e1",
+      "stroke-width": 1.8,
+      "stroke-linecap": "round",
+      "stroke-linejoin": "round",
+    }));
+  }
+
+  // X-axis T1, T2... labels & color-coded dots with <title> tooltips
+  const labelStep = n > 10 ? Math.ceil(n / 8) : 1;
+  coords.forEach((c, idx) => {
+    if (idx % labelStep === 0 || idx === n - 1) {
+      const xl = svgEl("text", {
+        x: c.x.toFixed(1),
+        y: H - 4,
+        "text-anchor": "middle",
+        fill: "#8b98b1",
+        "font-size": "8.5",
+      });
+      xl.textContent = `T${c.pt.turn}`;
+      svg.appendChild(xl);
+    }
+
+    const dot = svgEl("circle", {
+      cx: c.x.toFixed(1),
+      cy: c.y.toFixed(1),
+      r: 4.3,
+      fill: sentimentDotColor(c.sc, c.pt.label),
+      stroke: "#131926",
+      "stroke-width": 1.5,
+    });
+    const scoreStr = c.sc > 0 ? `+${c.sc}` : `${c.sc}`;
+    const snip = c.pt.snippet ? ` — "${c.pt.snippet}"` : "";
+    const tip = svgEl("title");
+    tip.textContent = `T${c.pt.turn} · ${c.pt.label} (${scoreStr})${snip}`;
+    dot.appendChild(tip);
+    svg.appendChild(dot);
+  });
+
+  const wrap = el("div", "sentiment-chart-wrap");
+  wrap.appendChild(svg);
+  box.appendChild(wrap);
+}
+
+function updateQueryPill(pillEl, queriedState, queriedAt) {
+  if (!queriedState || queriedState === "idle") {
+    pillEl.style.display = "none";
+    pillEl.textContent = "";
+    return;
+  }
+  pillEl.style.display = "inline-flex";
+  if (queriedState === "querying") {
+    pillEl.className = "badge querying";
+    pillEl.textContent = "Querying…";
+  } else {
+    pillEl.className = "badge warn";
+    pillEl.textContent = queriedAt ? `Queried · ${queriedAt}` : "Queried";
+  }
+}
+
+function renderAreaOss(area) {
+  const statusEl = document.getElementById("net-area-status");
+  const queryEl = document.getElementById("net-area-query");
+  const bodyEl = document.getElementById("net-area-body");
+  bodyEl.replaceChildren();
+
+  const isIncident = area.status === "incident";
+  statusEl.className = "badge " + (isIncident ? "bad" : "good");
+  statusEl.textContent = area.status_label;
+  updateQueryPill(queryEl, area.queried_state, area.queried_at);
+
+  const safePill = el(
+    "span",
+    "badge " + (area.safe_to_remediate ? "good" : "bad"),
+    area.safe_to_remediate ? "true (safe)" : "false (engineering lock)"
+  );
+
+  if (isIncident) {
+    const sevCls = area.severity === "major" ? "bad" : "warn";
+    bodyEl.appendChild(
+      kvGrid([
+        ["Incident", el("span", "mono", `${area.incident_id} · ${area.incident_type}`)],
+        ["Severity / Scope", (() => {
+          const s = el("span");
+          s.append(
+            el("span", "badge " + sevCls, String(area.severity || "").toUpperCase()),
+            document.createTextNode(` · ${area.premises_affected ?? 0} premises`)
+          );
+          return s;
+        })()],
+        ["Started at", el("span", "mono muted", area.started_at || "—")],
+        ["Est. restoration", el("span", "mono", area.estimated_restoration || "—")],
+        ["safe_to_remediate", safePill],
+      ])
+    );
+    if (area.customer_message) {
+      bodyEl.appendChild(el("div", "oss-msg", area.customer_message));
+    }
+  } else {
+    bodyEl.appendChild(
+      kvGrid([
+        ["Postcode area", el("span", "mono", area.postcode_area)],
+        ["safe_to_remediate", safePill],
+        ["Last updated", el("span", "mono muted", area.last_updated)],
+      ])
+    );
+  }
+}
+
+function renderRouterOss(router) {
+  const statusEl = document.getElementById("net-router-status");
+  const queryEl = document.getElementById("net-router-query");
+  const bodyEl = document.getElementById("net-router-body");
+  bodyEl.replaceChildren();
+
+  const wanClass = router.wan_link === "up"
+    ? "good"
+    : (router.wan_link === "degraded" ? "warn" : "bad");
+  statusEl.className = "badge " + (router.online ? wanClass : "bad");
+  statusEl.textContent = `${router.online ? "Online" : "Offline"} · WAN ${String(router.wan_link).toUpperCase()}`;
+  updateQueryPill(queryEl, router.queried_state, router.queried_at);
+
+  const ledCls = router.led_state.includes("red")
+    ? "bad"
+    : (router.led_state.includes("amber") || router.led_state.includes("white") ? "warn" : "good");
+  const ontCls = router.ont_los_led === "off" ? "good" : "bad";
+
+  bodyEl.appendChild(
+    kvGrid([
+      ["Equipment", `${router.model} + ${router.ont_model}`],
+      ["Broadband LED", el("span", "badge mono " + ledCls, router.led_state)],
+      ["ONT LOS LED", el("span", "badge mono " + ontCls, router.ont_los_led)],
+      [
+        "Uptime / FW",
+        `${router.uptime_hours}h · Firmware update: ${router.firmware_updating ? "Active" : "No"}`,
+      ],
+      ["Last reboot", el("span", "mono muted", router.last_reboot_at || "—")],
+    ])
+  );
+}
+
+function renderKbSopStrip(kbSop) {
+  const queryEl = document.getElementById("net-kb-query");
+  const bodyEl = document.getElementById("net-kb-body");
+  bodyEl.replaceChildren();
+  updateQueryPill(queryEl, kbSop.queried_state, kbSop.queried_at);
+
+  const rules = kbSop.sop_rules || {};
+  const ruleRow = el("div", "chip-row");
+  for (const rid of ["SOP-R1", "SOP-R3", "SOP-R4", "SOP-R6"]) {
+    const st = rules[rid] || "pending";
+    const cls = st === "pass" ? "badge good" : (st === "blocked" ? "badge bad" : "badge");
+    const sym = st === "pass" ? "✓ " : (st === "blocked" ? "✕ " : "○ ");
+    ruleRow.appendChild(el("span", cls, `${sym}${rid}`));
+  }
+  bodyEl.appendChild(ruleRow);
+
+  const citations = kbSop.citations || [];
+  if (citations.length) {
+    const citRow = el("div", "chip-row");
+    citRow.style.marginTop = "5px";
+    for (const c of citations) {
+      const label = c.section ? `${c.doc_id} · ${c.section}` : c.doc_id;
+      citRow.appendChild(el("span", "chip", label));
+    }
+    bodyEl.appendChild(citRow);
+  }
+}
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const text = input.value.trim();
+  if (!text) return;
+  input.value = "";
+  sendBtn.disabled = true;
+  bubble("customer", text, false);
+  const out = bubble("agent", "Connecting…", true);
+  let gotToken = false;
+  const pendingInline = [];
+  try {
+    const res = await fetch("/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ session_id: SESSION_ID, customer_id: CUSTOMER_ID, message: text }),
+    });
+    const reader = res.body.getReader();
+    const dec = new TextDecoder();
+    let buf = "";
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buf += dec.decode(value, { stream: true });
+      const parts = buf.split("\n\n");
+      buf = parts.pop();
+      for (const part of parts) {
+        if (!part.startsWith("data: ")) continue;
+        const ev = JSON.parse(part.slice(6));
+        if (ev.kind === "sentiment") {
+          renderSentiment(ev.current, ev.history, ev.trend, ev.trend_label);
+        } else if (ev.kind === "status" && !gotToken) {
+          out.textContent = ev.text;
+        } else if (ev.kind === "network_query") {
+          if (ev.section === "area") {
+            updateQueryPill(document.getElementById("net-area-query"), ev.queried_state, ev.queried_at);
+            if (ev.queried_state === "queried") flashCard("net-area-card");
+          } else if (ev.section === "router") {
+            updateQueryPill(document.getElementById("net-router-query"), ev.queried_state, ev.queried_at);
+            if (ev.queried_state === "queried") flashCard("net-router-card");
+          } else if (ev.section === "kb_sop") {
+            renderKbSopStrip(ev);
+            if (ev.queried_state === "queried") flashCard("net-kb-card");
+          }
+        } else if (ev.kind === "token") {
+          if (!gotToken) {
+            out.textContent = "";
+            out.classList.remove("status-only");
+            gotToken = true;
+          }
+          out.textContent += ev.text;
+        } else if (ev.kind === "fact") {
+          freshKeys.add(ev.fact.key);
+          refreshContext();
+        } else if (ev.kind === "gate") {
+          refreshContext();
+        } else if (ev.kind === "confirmation" && ev.confirmation) {
+          pendingInline.push(ev.confirmation);
+        } else if (ev.kind === "error") {
+          out.classList.remove("status-only");
+          if (!gotToken) { out.textContent = ""; gotToken = true; }
+          out.textContent += "\n[error] " + ev.message;
+        }
+        chatEl.scrollTop = chatEl.scrollHeight;
+      }
+    }
+    if (!gotToken) {
+      out.classList.remove("status-only");
+      out.textContent = "(No response returned — check server logs.)";
+    }
+    for (const conf of pendingInline) renderInlineConfirmation(conf);
+  } finally {
+    sendBtn.disabled = false;
+    input.focus();
+    refreshContext();
+  }
+});
+
+async function refreshContext() {
+  const url = `/context/${encodeURIComponent(CUSTOMER_ID)}?session_id=${encodeURIComponent(SESSION_ID)}`;
+  const res = await fetch(url);
+  if (!res.ok) return;
+  const c = await res.json();
+  const cdp = c.cdp;
+  const net = c.network_data;
+  const cvm = c.cvm;
+
+  resetDemoBtn.style.display = c.debug_routes_enabled ? "inline-flex" : "none";
+  document.getElementById("signed-in").textContent =
+    `Signed in as ${cdp.display_name} · ${cdp.postcode_area}`;
+
+  // 1. CDP: Customer Data
+  const custBox = document.getElementById("cdp-customer");
+  custBox.replaceChildren();
+  const consentBadge = el(
+    "span",
+    "badge " + (cdp.marketing_consent ? "good" : "bad"),
+    cdp.marketing_consent ? "Opted in" : "Opted out"
+  );
+  const contactNode = el("div");
+  contactNode.appendChild(el("div", "mono", cdp.contact_phone || "—"));
+  contactNode.appendChild(el("div", "mono muted", cdp.contact_email || "—"));
+  custBox.appendChild(
+    kvGrid([
+      ["Name", cdp.display_name],
+      ["Customer ID", el("span", "mono", cdp.customer_id)],
+      ["Address", cdp.address],
+      ["Customer since", cdp.customer_since],
+      ["Marketing", consentBadge],
+      ["Contact", contactNode],
+    ])
+  );
+
+  // 2. CDP: Product Data
+  const prodBox = document.getElementById("cdp-product");
+  prodBox.replaceChildren();
+  const addonsNode = el("div");
+  if (!cdp.active_addons || !cdp.active_addons.length) {
+    addonsNode.appendChild(el("span", "dim-empty", "— none —"));
+  } else {
+    const wrap = el("div", "chip-row");
+    for (const ad of cdp.active_addons) {
+      wrap.appendChild(
+        el("span", "badge good", `${ad.name} (${formatGbp(ad.monthly_cost_gbp)})`)
+      );
+    }
+    addonsNode.appendChild(wrap);
+  }
+  prodBox.appendChild(
+    kvGrid([
+      ["Plan & speed", cdp.plan_name],
+      ["Monthly fee", `£${cdp.monthly_fee_gbp.toFixed(2)}/mo`],
+      ["Tier", cdp.tier_label],
+      ["Contract end", `${cdp.contract_end_date} (${cdp.days_until_contract_end}d left)`],
+      ["Equipment", cdp.equipment.join(" · ")],
+      ["Active add-ons", addonsNode],
+    ])
+  );
+
+  // 3. CDP: Service History
+  const ticketBadge = document.getElementById("cdp-ticket-badge");
+  if (cdp.current_ticket_status === "Open") {
+    ticketBadge.className = "badge bad";
+    ticketBadge.textContent = "Ticket: Open";
+  } else if (cdp.current_ticket_status === "Resolved") {
+    ticketBadge.className = "badge good";
+    ticketBadge.textContent = "Ticket: Resolved";
+  } else {
+    ticketBadge.className = "badge";
+    ticketBadge.textContent = "No open ticket";
+  }
+
+  const svcBox = document.getElementById("cdp-service");
+  svcBox.replaceChildren();
+  const ticketSummary = cdp.current_ticket_status === "Open"
+    ? `${cdp.current_ticket_code} (opened ${shortDate(cdp.current_ticket_raised_at)})`
+    : (cdp.current_ticket_status === "Resolved" ? "Resolved" : "— none —");
+  svcBox.appendChild(kvGrid([["Current ticket", ticketSummary]]));
+
+  if (cdp.active_service_actions && cdp.active_service_actions.length) {
+    const actRow = el("div", "chip-row");
+    actRow.style.marginTop = "7px";
+    for (const a of cdp.active_service_actions) {
+      const cls = a.kind === "engineer_booking" ? "badge warn" : "badge good";
+      const chip = el("span", cls, `✓ ${a.label}`);
+      chip.title = a.detail;
+      actRow.appendChild(chip);
+    }
+    svcBox.appendChild(actRow);
+
+    // Sync inline confirmation cards if resolved via chat ("yes please")
+    for (const cardNode of chatEl.querySelectorAll(".confirm-card")) {
+      const btnRow = cardNode.querySelector(".row");
+      if (btnRow && btnRow.querySelector("button")) {
+        const cid = cardNode.dataset.confirmationId;
+        const stillPending = (c.pending_confirmations || []).some(
+          (p) => p.confirmation_id === cid && p.status === "pending"
+        );
+        if (!stillPending) {
+          btnRow.replaceChildren(el("span", "badge light-good", "Confirmed"));
+        }
+      }
+    }
+  }
+
+  const fhTitle = el("div", "slot-group-label", "Past Resolved Issues");
+  fhTitle.style.marginTop = "8px";
+  svcBox.appendChild(fhTitle);
+  if (!cdp.fault_history || !cdp.fault_history.length) {
+    svcBox.appendChild(el("div", "dim-empty", "— no prior issues —"));
+  } else {
+    const tbl = el("table", "compact");
+    const thead = el("thead");
+    const hr = el("tr");
+    for (const h of ["Date", "Issue", "Resolution"]) hr.appendChild(el("th", "", h));
+    thead.appendChild(hr);
+    tbl.appendChild(thead);
+    const tbody = el("tbody");
+    for (const fh of cdp.fault_history) {
+      const tr = el("tr");
+      tr.appendChild(el("td", "mono muted", shortDate(fh.resolved_at)));
+      tr.appendChild(el("td", "mono", fh.fault_code));
+      tr.appendChild(el("td", "muted", fh.resolution));
+      tbody.appendChild(tr);
+    }
+    tbl.appendChild(tbody);
+    svcBox.appendChild(tbl);
+  }
+
+  // 4. CDP: Graphical Inline SVG Sentiment Trend
+  renderSentiment(
+    cdp.current_sentiment,
+    cdp.sentiment_history,
+    cdp.sentiment_trend,
+    cdp.sentiment_trend_label
+  );
+
+  // 5. CDP: All 10 Customer Context Slots
+  document.getElementById("cdp-ctx-count").textContent =
+    `${cdp.populated_count} / ${cdp.total_slots} populated`;
+  const ctxBox = document.getElementById("cdp-context");
+  ctxBox.replaceChildren();
+  let lastGroup = "";
+  for (const slot of cdp.context_slots) {
+    if (slot.group !== lastGroup) {
+      lastGroup = slot.group;
+      ctxBox.appendChild(el("div", "slot-group-label", slot.group));
+    }
+    if (!slot.populated) {
+      const emptyRow = el("div", "ctx-slot empty");
+      emptyRow.appendChild(el("span", "k", slot.key));
+      emptyRow.appendChild(el("span", "dim-empty", "— empty —"));
+      ctxBox.appendChild(emptyRow);
+    } else {
+      const isFresh = slot.is_new_this_session || freshKeys.has(slot.key);
+      const row = el("div", "ctx-slot filled" + (isFresh ? " fresh" : ""));
+      const top = el("div", "row-top");
+      const left = el("span");
+      left.appendChild(el("span", "k", slot.key));
+      left.appendChild(el("span", "val", String(slot.value)));
+      top.appendChild(left);
+      top.appendChild(
+        el("span", "badge " + (isFresh ? "good" : "teal"), isFresh ? "NEW" : "SAVED")
+      );
+      row.appendChild(top);
+      if (slot.source_quote) {
+        row.appendChild(el("div", "quote", `“${slot.source_quote}”`));
+      }
+      ctxBox.appendChild(row);
+    }
+  }
+
+  // System 2: Live OSS Network Data (always visible immediately on load)
+  document.getElementById("net-address").textContent = net.address;
+  const hasAnyFault = Boolean(
+    c.open_fault_code || net.area.status === "incident" || !net.router.online
+  );
+  resolveFaultBtn.style.display =
+    c.debug_routes_enabled && hasAnyFault ? "inline-flex" : "none";
+  renderAreaOss(net.area);
+  renderRouterOss(net.router);
+  renderKbSopStrip(net.kb_sop);
+
+  // System 3: Customer Value Management (CVM)
+  document.getElementById("cvm-summary").textContent =
+    `${cvm.accepted_count} accepted · ${cvm.declined_count} declined`;
+  const cvmBar = document.getElementById("cvm-bar");
+  cvmBar.className = "cvm-status " + (cvm.gate_open ? "open" : "blocked");
+  document.getElementById("cvm-mode").textContent = cvm.mode;
+  document.getElementById("cvm-reason").textContent =
+    cvm.gate_reason || (cvm.gate_open ? "Eligible for Next Best Offers" : "Commercial offers held");
+  const cvmConsent = document.getElementById("cvm-consent");
+  cvmConsent.className = "badge " + (cvm.marketing_consent ? "good" : "bad");
+  cvmConsent.textContent = `Consent: ${cvm.marketing_consent ? "Yes" : "No"}`;
+
+  const nboList = cvm.next_best_offers || [];
+  document.getElementById("cvm-nbo-count").textContent = `${nboList.length} matched`;
+  const nboBox = document.getElementById("cvm-nbo");
+  nboBox.replaceChildren();
+  if (!nboList.length) {
+    nboBox.appendChild(
+      el(
+        "div",
+        "dim-empty",
+        "No offers matched yet. Opportunities appear here as customer context slots populate."
+      )
+    );
+  } else {
+    for (const o of nboList) {
+      const card = el("div", "nbo-card");
+      const top = el("div", "nbo-top");
+      const titleWrap = el("div", "nbo-title");
+      titleWrap.appendChild(el("span", "nbo-rank", `#${o.rank}`));
+      titleWrap.appendChild(document.createTextNode(o.name));
+      top.appendChild(titleWrap);
+
+      let bCls = "badge warn";
+      if (o.gate_status === "eligible" || o.gate_status === "confirmed") bCls = "badge good";
+      else if (o.gate_status === "awaiting_confirmation") bCls = "badge violet";
+      else if (o.gate_status === "declined") bCls = "badge bad";
+      top.appendChild(el("span", bCls, o.status_label));
+      card.appendChild(top);
+
+      card.appendChild(el("div", "nbo-price", formatGbp(o.monthly_cost_gbp)));
+      card.appendChild(el("div", "nbo-desc", o.description));
+
+      if (o.matched_facts && o.matched_facts.length) {
+        const chips = el("div", "chip-row");
+        for (const mf of o.matched_facts) chips.appendChild(el("span", "chip", mf));
+        card.appendChild(chips);
+      }
+      if (o.customer_quote) {
+        card.appendChild(el("div", "nbo-quote", `“${o.customer_quote}”`));
+      }
+      if (o.confirmation_id && o.gate_status === "awaiting_confirmation") {
+        const act = el("div", "nbo-actions");
+        const cBtn = el("button", "sm", "Confirm");
+        cBtn.type = "button";
+        cBtn.addEventListener("click", () => decideConfirmation(o.confirmation_id, true));
+        const dBtn = el("button", "sm cancel", "Decline");
+        dBtn.type = "button";
+        dBtn.addEventListener("click", () => decideConfirmation(o.confirmation_id, false));
+        act.append(cBtn, dBtn);
+        card.appendChild(act);
+      }
+      nboBox.appendChild(card);
+    }
+  }
+
+  // Offer History (Feedback Loop)
+  const histBox = document.getElementById("cvm-history");
+  histBox.replaceChildren();
+  const histList = cvm.offer_history || [];
+  if (!histList.length) {
+    histBox.appendChild(el("div", "dim-empty", "— no prior offer history —"));
+  } else {
+    const tbl = el("table", "compact");
+    const thead = el("thead");
+    const hr = el("tr");
+    for (const h of ["Offer", "Date / Ch.", "Status", "Reason"]) {
+      hr.appendChild(el("th", "", h));
+    }
+    thead.appendChild(hr);
+    tbl.appendChild(thead);
+    const tbody = el("tbody");
+    for (const item of histList) {
+      const tr = el("tr");
+      const nameTd = el("td");
+      nameTd.appendChild(el("div", "", item.offer_name));
+      nameTd.appendChild(el("div", "mono muted", formatGbp(item.monthly_cost_gbp)));
+      tr.appendChild(nameTd);
+
+      tr.appendChild(el("td", "mono muted", `${shortDate(item.offered_at)} · ${item.channel}`));
+
+      const stTd = el("td");
+      const isAcc = item.status === "accepted";
+      stTd.appendChild(
+        el("span", "badge " + (isAcc ? "good" : "bad"), isAcc ? "Accepted" : "Declined")
+      );
+      if (item.in_cooldown) {
+        const cd = el("div");
+        cd.style.marginTop = "3px";
+        cd.appendChild(el("span", "badge warn", "90d cooldown"));
+        stTd.appendChild(cd);
+      }
+      tr.appendChild(stTd);
+
+      tr.appendChild(el("td", "muted", item.reason));
+      tbody.appendChild(tr);
+    }
+    tbl.appendChild(tbody);
+    histBox.appendChild(tbl);
+  }
+}
+
+resolveFaultBtn.addEventListener("click", async () => {
+  const url = `/debug/resolve-fault/${encodeURIComponent(CUSTOMER_ID)}?session_id=${encodeURIComponent(SESSION_ID)}`;
+  const res = await fetch(url, { method: "POST" });
+  if (res.status === 404) {
+    resolveFaultBtn.style.display = "none";
+    return;
+  }
+  refreshContext();
+});
+
+resetDemoBtn.addEventListener("click", async () => {
+  const res = await fetch("/debug/reset-demo", { method: "POST" });
+  if (res.ok) location.reload();
+});
+
+refreshContext();
+setInterval(refreshContext, 3000);
+</script>
+</body>
+</html>

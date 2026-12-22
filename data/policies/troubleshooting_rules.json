@@ -1,0 +1,68 @@
+{
+  "policy_id": "NIMBUS-TS-SOP",
+  "version": "1.0",
+  "updated_at": "2026-12-21T06:00:00Z",
+  "rules": [
+    {
+      "rule_id": "SOP-R1",
+      "name": "Check Mass or Area Outage First",
+      "stage": "outage_triage",
+      "blocks_actions": ["factory_reset", "request_engineer_booking"],
+      "condition": "Active area incident explains customer symptom or outage_checked is false",
+      "description": "Always run lookup_area_network_status first. When an active area outage explains the symptom, share verbatim customer_message and exact estimated_restoration; never instruct a router reset and never book a home engineer.",
+      "recovery_hint": "Run lookup_area_network_status first. If an active area outage is present, quote customer_message and estimated_restoration verbatim, do not ask the customer to reset their router, and do not book a home engineer."
+    },
+    {
+      "rule_id": "SOP-R2",
+      "name": "Enforce Unsafe-Remediation Engineering Lock",
+      "stage": "safety_lock",
+      "blocks_actions": ["propose_line_remediation", "request_engineer_booking"],
+      "condition": "area.safe_to_remediate == false",
+      "description": "When safe_to_remediate is false in the customer's postcode area, block both remote line remediation and standard premises engineer visits; escalate to core network engineering.",
+      "recovery_hint": "Remote line remediation and standard premises engineer visits are blocked because safe_to_remediate is false in this area. Refuse workarounds plainly and escalate to network engineering."
+    },
+    {
+      "rule_id": "SOP-R3",
+      "name": "Check Router Telemetry and Isolate Fault Layer",
+      "stage": "router_isolation",
+      "requires_prior": ["SOP-R1"],
+      "condition": "outage_checked == true and no explaining area outage",
+      "description": "Call check_router_status(customer_id) after checking area outage status and consult KB-001 to isolate single-device, Wi-Fi, Nimbus Hub 4, Nimbus Fibre ONT, or external line faults.",
+      "recovery_hint": "Call lookup_area_network_status first, then call check_router_status(customer_id) and consult KB-001 before recommending resets or escalation."
+    },
+    {
+      "rule_id": "SOP-R4",
+      "name": "Soft Restart Before Factory Reset and Firmware Update Lock",
+      "stage": "device_recovery",
+      "blocks_actions": ["factory_reset", "soft_restart_during_firmware"],
+      "condition": "active_outage == false and firmware_updating == false and (for factory_reset: soft_restart_done == true and soft_restart_outcome == 'unresolved')",
+      "description": "Follow KB-002: never restart or reset while firmware_updating is true (flashing white LED); never recommend or record a pinhole factory reset during an outage or before an unresolved 30-second soft restart; always warn that custom Wi-Fi SSID/password and hub settings revert to the Nimbus Hub 4 rear sticker.",
+      "recovery_hint": "Cannot run factory_reset yet. Ensure no area outage is active, verify firmware_updating is false via check_router_status, complete a 30-second soft_restart (outcome='unresolved') first, and warn the customer that custom Wi-Fi settings will be wiped."
+    },
+    {
+      "rule_id": "SOP-R5",
+      "name": "In-Home Wi-Fi Coverage vs. Line-Side Remediation Boundary",
+      "stage": "remediation_boundary",
+      "blocks_actions": ["propose_line_remediation", "request_engineer_booking"],
+      "condition": "fault_code == 'WIFI_DEAD_ZONES' blocks line remediation and engineer visits; line-side faults require safe_to_remediate == true and remain proposals only",
+      "description": "WIFI_DEAD_ZONES is an in-home wireless coverage issue (no line reset, no home engineer visit). Line-side faults with safe_to_remediate=true may propose remote remediation without auto-applying.",
+      "recovery_hint": "WIFI_DEAD_ZONES is an in-home wireless coverage issue: do not propose line remediation or book a line engineer. Recommend Nimbus Hub 4 placement adjustments (KB-001) or mesh Wi-Fi hardware."
+    },
+    {
+      "rule_id": "SOP-R6",
+      "name": "SOP-Gated Home Engineer Booking and Operator Approval",
+      "stage": "engineer_dispatch",
+      "requires_flags": [
+        "outage_checked",
+        "no_explaining_outage",
+        "safe_to_remediate",
+        "not_wifi_dead_zones",
+        "router_checked",
+        "soft_restart_unresolved"
+      ],
+      "condition": "outage_checked and not area_outage_active and safe_to_remediate and fault_code != 'WIFI_DEAD_ZONES' and router_checked and soft_restart_outcome == 'unresolved'",
+      "description": "Engineer booking is permitted only after area status is checked and clear, safe_to_remediate is true, fault_code is not WIFI_DEAD_ZONES, check_router_status has run, and a 30-second soft restart remained unresolved. Always halts at awaiting_human_approval.",
+      "recovery_hint": "Complete all SOP-R6 prerequisites before calling request_engineer_booking: (1) lookup_area_network_status (must have no active explaining outage and safe_to_remediate=true), (2) fault_code != WIFI_DEAD_ZONES, (3) check_router_status, and (4) record_diagnostic_step(step='soft_restart', outcome='unresolved')."
+    }
+  ]
+}
